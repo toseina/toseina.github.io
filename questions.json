@@ -1,0 +1,1426 @@
+{
+    "cpp": [
+        {
+            "q": "Care este extensia unui fișier sursă C++?",
+            "a": [
+                ".html",
+                ".cpp",
+                ".css",
+                ".txt"
+            ],
+            "correct": 1
+        },
+        {
+            "q": "Ce instrucțiune este folosită pentru afișarea datelor?",
+            "a": [
+                "cin",
+                "cout",
+                "int",
+                "return"
+            ],
+            "correct": 1
+        },
+        {
+            "q": "Ce tip de date este folosit pentru numere întregi?",
+            "a": [
+                "float",
+                "char",
+                "int",
+                "string"
+            ],
+            "correct": 2
+        },
+        {
+            "q": "Ce simbol se folosește pentru atribuirea unei valori?",
+            "a": [
+                "==",
+                "=",
+                "!=",
+                "<"
+            ],
+            "correct": 1
+        },
+        {
+            "q": "Ce structură este folosită pentru o decizie?",
+            "a": [
+                "if",
+                "for",
+                "while",
+                "cout"
+            ],
+            "correct": 0
+        },
+        {
+            "q": "Ce structură repetă instrucțiunile de un număr cunoscut de ori?",
+            "a": [
+                "if",
+                "switch",
+                "for",
+                "cin"
+            ],
+            "correct": 2
+        },
+        {
+            "q": "Ce operator verifică dacă două valori sunt egale?",
+            "a": [
+                "=",
+                "==",
+                "!=",
+                "%"
+            ],
+            "correct": 1
+        },
+        {
+            "q": "Ce operator calculează restul împărțirii?",
+            "a": [
+                "/",
+                "*",
+                "%",
+                "+"
+            ],
+            "correct": 2
+        },
+        {
+            "q": "Care este primul număr Fibonacci?",
+            "a": [
+                "0",
+                "2",
+                "3",
+                "5"
+            ],
+            "correct": 0
+        },
+        {
+            "q": "Ce instrucțiune citește o valoare de la tastatură?",
+            "a": [
+                "cout",
+                "cin",
+                "if",
+                "endl"
+            ],
+            "correct": 1
+        },
+        {
+            "q": "Ce bibliotecă este folosită pentru funcțiile matematice?",
+            "a": [
+                "iostream",
+                "cmath",
+                "string",
+                "iomanip"
+            ],
+            "correct": 1
+        },
+        {
+            "q": "Care este rezultatul expresiei 10 % 3?",
+            "a": [
+                "0",
+                "1",
+                "2",
+                "3"
+            ],
+            "correct": 1
+        },
+        {
+            "q": "Ce algoritm este folosit pentru determinarea celui mai mare divizor comun?",
+            "a": [
+                "Fibonacci",
+                "Euclid",
+                "Sortare",
+                "Căutare binară"
+            ],
+            "correct": 1
+        },
+        {
+            "q": "Ce tip de date poate memora valori adevărat sau fals?",
+            "a": [
+                "int",
+                "char",
+                "bool",
+                "float"
+            ],
+            "correct": 2
+        },
+        {
+            "q": "Ce instrucțiune oprește o buclă?",
+            "a": [
+                "break",
+                "continue",
+                "if",
+                "cin"
+            ],
+            "correct": 0
+        },
+        {
+            "q": "Care este funcția principală a unui program C++?",
+            "a": [
+                "start()",
+                "main()",
+                "program()",
+                "run()"
+            ],
+            "correct": 1
+        },
+        {
+            "q": "Ce bibliotecă permite utilizarea instrucțiunilor cin și cout?",
+            "a": [
+                "<cmath>",
+                "<string>",
+                "<iostream>",
+                "<iomanip>"
+            ],
+            "correct": 2
+        },
+        {
+            "q": "Ce simbol marchează sfârșitul unei instrucțiuni în C++?",
+            "a": [
+                ".",
+                ":",
+                ";",
+                ","
+            ],
+            "correct": 2
+        },
+        {
+            "q": "Ce tip de date memorează un singur caracter?",
+            "a": [
+                "string",
+                "char",
+                "int",
+                "bool"
+            ],
+            "correct": 1
+        },
+        {
+            "q": "Ce valoare reprezintă constanta PI aproximativ?",
+            "a": [
+                "2.14",
+                "3.14",
+                "4.13",
+                "3.41"
+            ],
+            "correct": 1
+        },
+        {
+            "q": "Ce instrucțiune execută o ramură dacă o condiție este adevărată?",
+            "a": [
+                "for",
+                "while",
+                "if",
+                "break"
+            ],
+            "correct": 2
+        },
+        {
+            "q": "Ce structură permite alegerea între mai multe cazuri?",
+            "a": [
+                "switch",
+                "while",
+                "do",
+                "continue"
+            ],
+            "correct": 0
+        },
+        {
+            "q": "Ce structură repetitivă verifică condiția înainte de executarea instrucțiunilor?",
+            "a": [
+                "do while",
+                "while",
+                "switch",
+                "if"
+            ],
+            "correct": 1
+        },
+        {
+            "q": "Ce operator logic reprezintă conjuncția logică?",
+            "a": [
+                "||",
+                "!",
+                "&&",
+                "=="
+            ],
+            "correct": 2
+        },
+        {
+            "q": "Ce operator logic reprezintă disjuncția logică?",
+            "a": [
+                "&&",
+                "||",
+                "!",
+                "%"
+            ],
+            "correct": 1
+        },
+        {
+            "q": "Ce instrucțiune sare peste iterația curentă a unei bucle?",
+            "a": [
+                "break",
+                "return",
+                "continue",
+                "exit"
+            ],
+            "correct": 2
+        },
+        {
+            "q": "Ce rezultat are expresia 5 / 2 dacă ambele valori sunt de tip int?",
+            "a": [
+                "2.5",
+                "2",
+                "3",
+                "1"
+            ],
+            "correct": 1
+        },
+        {
+            "q": "Cum se declară o constantă în C++?",
+            "a": [
+                "var int x",
+                "const int x",
+                "constant x",
+                "fixed int x"
+            ],
+            "correct": 1
+        },
+        {
+            "q": "Ce instrucțiune afișează un mesaj pe ecran?",
+            "a": [
+                "cin >>",
+                "cout <<",
+                "read()",
+                "input()"
+            ],
+            "correct": 1
+        },
+        {
+            "q": "Ce funcție calculează rădăcina pătrată a unui număr?",
+            "a": [
+                "pow()",
+                "abs()",
+                "sqrt()",
+                "round()"
+            ],
+            "correct": 2
+        },
+        {
+            "q": "Ce funcție calculează puterea unui număr?",
+            "a": [
+                "sqrt()",
+                "pow()",
+                "max()",
+                "min()"
+            ],
+            "correct": 1
+        },
+        {
+            "q": "Ce reprezintă o variabilă?",
+            "a": [
+                "O valoare care nu se poate modifica",
+                "O zonă de memorie în care se stochează o valoare",
+                "O bibliotecă",
+                "O instrucțiune de afișare"
+            ],
+            "correct": 1
+        },
+        {
+            "q": "Care este formula ecuației de gradul I?",
+            "a": [
+                "ax² + bx + c = 0",
+                "ax + b = 0",
+                "x² = a",
+                "a + b = c²"
+            ],
+            "correct": 1
+        },
+        {
+            "q": "Care este formula discriminantului unei ecuații de gradul al II-lea?",
+            "a": [
+                "b² - 4ac",
+                "a² - 4bc",
+                "b² + 4ac",
+                "4ab - c²"
+            ],
+            "correct": 0
+        },
+        {
+            "q": "Câte soluții reale distincte are o ecuație de gradul al II-lea dacă discriminantul este pozitiv?",
+            "a": [
+                "Nicio soluție",
+                "O soluție",
+                "Două soluții",
+                "Infinit de multe"
+            ],
+            "correct": 2
+        },
+        {
+            "q": "Ce algoritm este folosit pentru simplificarea unei fracții?",
+            "a": [
+                "Algoritmul de sortare",
+                "Algoritmul lui Euclid",
+                "Căutarea binară",
+                "Algoritmul Fibonacci"
+            ],
+            "correct": 1
+        },
+        {
+            "q": "Care este formula distanței dintre două puncte din plan?",
+            "a": [
+                "d = x1 + x2",
+                "d = √((x2-x1)² + (y2-y1)²)",
+                "d = x1 * y1",
+                "d = x2 - y2"
+            ],
+            "correct": 1
+        },
+        {
+            "q": "Cum se calculează aria unui triunghi folosind baza și înălțimea?",
+            "a": [
+                "b * h",
+                "b + h",
+                "(b * h) / 2",
+                "2 * b * h"
+            ],
+            "correct": 2
+        },
+        {
+            "q": "Ce condiție trebuie îndeplinită pentru ca un număr să fie prim?",
+            "a": [
+                "Să fie divizibil cu 2",
+                "Să aibă exact doi divizori pozitivi",
+                "Să fie impar",
+                "Să fie mai mare decât 10"
+            ],
+            "correct": 1
+        },
+        {
+            "q": "Care este primul număr prim?",
+            "a": [
+                "0",
+                "1",
+                "2",
+                "3"
+            ],
+            "correct": 2
+        },
+        {
+            "q": "Ce rezultat produce expresia 17 % 5?",
+            "a": [
+                "1",
+                "2",
+                "3",
+                "5"
+            ],
+            "correct": 1
+        },
+        {
+            "q": "Cum se extrage ultima cifră a unui număr întreg pozitiv n?",
+            "a": [
+                "n / 10",
+                "n % 10",
+                "n * 10",
+                "n + 10"
+            ],
+            "correct": 1
+        },
+        {
+            "q": "Cum se elimină ultima cifră a unui număr întreg pozitiv n?",
+            "a": [
+                "n % 10",
+                "n + 10",
+                "n / 10",
+                "n * 10"
+            ],
+            "correct": 2
+        },
+        {
+            "q": "Care este valoarea lui 6! (factorial)?",
+            "a": [
+                "120",
+                "360",
+                "720",
+                "24"
+            ],
+            "correct": 2
+        },
+        {
+            "q": "Care este următorul termen al șirului Fibonacci: 0, 1, 1, 2, 3, 5?",
+            "a": [
+                "6",
+                "7",
+                "8",
+                "10"
+            ],
+            "correct": 2
+        },
+        {
+            "q": "Ce instrucțiune poate fi folosită pentru citirea elementelor unui tablou?",
+            "a": [
+                "cout",
+                "cin",
+                "break",
+                "return"
+            ],
+            "correct": 1
+        },
+        {
+            "q": "Cum se declară un tablou cu 10 elemente de tip întreg?",
+            "a": [
+                "int a(10)",
+                "int a[10]",
+                "array a",
+                "int[10] a"
+            ],
+            "correct": 1
+        },
+        {
+            "q": "Care este primul indice al unui tablou în C++?",
+            "a": [
+                "1",
+                "-1",
+                "0",
+                "10"
+            ],
+            "correct": 2
+        },
+        {
+            "q": "Ce reprezintă a[0] într-un tablou?",
+            "a": [
+                "Ultimul element",
+                "Primul element",
+                "Numărul de elemente",
+                "Dimensiunea tabloului"
+            ],
+            "correct": 1
+        },
+        {
+            "q": "Ce metodă de căutare verifică elementele unul câte unul?",
+            "a": [
+                "Căutare binară",
+                "Sortare",
+                "Căutare secvențială",
+                "Interclasare"
+            ],
+            "correct": 2
+        },
+        {
+            "q": "Ce condiție trebuie să îndeplinească un tablou pentru căutarea binară clasică?",
+            "a": [
+                "Să fie gol",
+                "Să fie sortat",
+                "Să conțină doar numere pare",
+                "Să aibă exact 10 elemente"
+            ],
+            "correct": 1
+        },
+        {
+            "q": "Ce algoritm de sortare compară elementele vecine și le interschimbă?",
+            "a": [
+                "Bubble Sort",
+                "Căutare binară",
+                "Euclid",
+                "Fibonacci"
+            ],
+            "correct": 0
+        },
+        {
+            "q": "Ce înseamnă interclasarea a două tablouri?",
+            "a": [
+                "Ștergerea tuturor elementelor",
+                "Combinarea elementelor din două tablouri într-unul singur",
+                "Calcularea sumei elementelor",
+                "Inversarea unui tablou"
+            ],
+            "correct": 1
+        },
+        {
+            "q": "Cum se calculează suma elementelor unui tablou?",
+            "a": [
+                "Prin înmulțirea tuturor elementelor",
+                "Prin adunarea tuturor elementelor",
+                "Prin sortarea elementelor",
+                "Prin compararea indicilor"
+            ],
+            "correct": 1
+        },
+        {
+            "q": "Ce valoare se atribuie de obicei variabilei pentru determinarea minimului?",
+            "a": [
+                "0 indiferent de date",
+                "Primul element al tabloului",
+                "Ultimul indice",
+                "Numărul de elemente"
+            ],
+            "correct": 1
+        },
+        {
+            "q": "Ce valoare returnează expresia 2 * 3 + 4?",
+            "a": [
+                "14",
+                "10",
+                "24",
+                "20"
+            ],
+            "correct": 1
+        }
+    ],
+    "html": [
+        {
+            "q": "Ce înseamnă HTML?",
+            "a": [
+                "Hyper Text Markup Language",
+                "High Text Machine Language",
+                "Home Tool Markup Language",
+                "Hyperlinks Text Making Language"
+            ],
+            "correct": 0
+        },
+        {
+            "q": "Cu ce etichetă începe structura principală a unei pagini HTML?",
+            "a": [
+                "<body>",
+                "<html>",
+                "<head>",
+                "<title>"
+            ],
+            "correct": 1
+        },
+        {
+            "q": "Ce etichetă definește un titlu de nivel 1?",
+            "a": [
+                "<p>",
+                "<h1>",
+                "<title>",
+                "<head>"
+            ],
+            "correct": 1
+        },
+        {
+            "q": "Ce etichetă introduce un paragraf?",
+            "a": [
+                "<br>",
+                "<p>",
+                "<div>",
+                "<hr>"
+            ],
+            "correct": 1
+        },
+        {
+            "q": "Ce etichetă realizează o trecere la un rând nou?",
+            "a": [
+                "<br>",
+                "<hr>",
+                "<p>",
+                "<b>"
+            ],
+            "correct": 0
+        },
+        {
+            "q": "Ce etichetă introduce o imagine?",
+            "a": [
+                "<image>",
+                "<img>",
+                "<picture>",
+                "<src>"
+            ],
+            "correct": 1
+        },
+        {
+            "q": "Ce atribut indică adresa unei imagini?",
+            "a": [
+                "href",
+                "src",
+                "alt",
+                "width"
+            ],
+            "correct": 1
+        },
+        {
+            "q": "Ce etichetă creează o legătură către altă pagină?",
+            "a": [
+                "<link>",
+                "<a>",
+                "<href>",
+                "<url>"
+            ],
+            "correct": 1
+        },
+        {
+            "q": "Ce atribut indică destinația unui link?",
+            "a": [
+                "src",
+                "href",
+                "id",
+                "class"
+            ],
+            "correct": 1
+        },
+        {
+            "q": "Ce etichetă creează un tabel?",
+            "a": [
+                "<table>",
+                "<tab>",
+                "<tr>",
+                "<td>"
+            ],
+            "correct": 0
+        },
+        {
+            "q": "Ce etichetă definește un rând într-un tabel?",
+            "a": [
+                "<td>",
+                "<th>",
+                "<tr>",
+                "<table>"
+            ],
+            "correct": 2
+        },
+        {
+            "q": "Ce etichetă definește o listă neordonată?",
+            "a": [
+                "<ol>",
+                "<ul>",
+                "<li>",
+                "<dl>"
+            ],
+            "correct": 1
+        },
+        {
+            "q": "Ce etichetă creează o listă ordonată?",
+            "a": [
+                "<ul>",
+                "<li>",
+                "<ol>",
+                "<list>"
+            ],
+            "correct": 2
+        },
+        {
+            "q": "Ce element este folosit pentru crearea unui formular?",
+            "a": [
+                "<input>",
+                "<form>",
+                "<button>",
+                "<select>"
+            ],
+            "correct": 1
+        },
+        {
+            "q": "Ce tip de input permite selectarea unei singure opțiuni?",
+            "a": [
+                "checkbox",
+                "text",
+                "radio",
+                "file"
+            ],
+            "correct": 2
+        },
+        {
+            "q": "Ce tip de input permite selectarea mai multor opțiuni?",
+            "a": [
+                "radio",
+                "checkbox",
+                "submit",
+                "reset"
+            ],
+            "correct": 1
+        },
+        {
+            "q": "Ce etichetă este folosită pentru introducerea unui videoclip?",
+            "a": [
+                "<media>",
+                "<movie>",
+                "<video>",
+                "<play>"
+            ],
+            "correct": 2
+        },
+        {
+            "q": "Ce etichetă permite introducerea unui fișier audio?",
+            "a": [
+                "<sound>",
+                "<audio>",
+                "<music>",
+                "<mp3>"
+            ],
+            "correct": 1
+        },
+        {
+            "q": "Ce etichetă definește zona de conținut a paginii?",
+            "a": [
+                "<head>",
+                "<body>",
+                "<meta>",
+                "<title>"
+            ],
+            "correct": 1
+        },
+        {
+            "q": "Ce etichetă este folosită pentru text preformatat?",
+            "a": [
+                "<pre>",
+                "<br>",
+                "<strong>",
+                "<hr>"
+            ],
+            "correct": 0
+        },
+        {
+            "q": "Ce atribut stabilește lățimea unei imagini?",
+            "a": [
+                "height",
+                "width",
+                "size",
+                "href"
+            ],
+            "correct": 1
+        },
+        {
+            "q": "Ce etichetă definește o celulă obișnuită într-un tabel?",
+            "a": [
+                "<tr>",
+                "<th>",
+                "<td>",
+                "<table>"
+            ],
+            "correct": 2
+        },
+        {
+            "q": "Ce atribut al unui formular stabilește unde sunt trimise datele?",
+            "a": [
+                "action",
+                "method",
+                "name",
+                "value"
+            ],
+            "correct": 0
+        },
+        {
+            "q": "Ce etichetă definește titlul afișat în fila browserului?",
+            "a": [
+                "<h1>",
+                "<title>",
+                "<header>",
+                "<caption>"
+            ],
+            "correct": 1
+        },
+        {
+            "q": "Ce etichetă adaugă o linie orizontală?",
+            "a": [
+                "<br>",
+                "<line>",
+                "<hr>",
+                "<border>"
+            ],
+            "correct": 2
+        },
+        {
+            "q": "Care este declarația folosită pentru a indica un document HTML5?",
+            "a": [
+                "<html5>",
+                "<!DOCTYPE html>",
+                "<doctype>",
+                "<version=5>"
+            ],
+            "correct": 1
+        },
+        {
+            "q": "În ce secțiune se introduc informațiile despre document, precum titlul și metadatele?",
+            "a": [
+                "<body>",
+                "<footer>",
+                "<head>",
+                "<main>"
+            ],
+            "correct": 2
+        },
+        {
+            "q": "Ce atribut al etichetei body poate stabili culoarea de fond în HTML-ul clasic?",
+            "a": [
+                "text",
+                "bgcolor",
+                "background-color",
+                "color"
+            ],
+            "correct": 1
+        },
+        {
+            "q": "Ce atribut al etichetei body putea stabili culoarea textului în HTML-ul clasic?",
+            "a": [
+                "text",
+                "font",
+                "fgcolor",
+                "style"
+            ],
+            "correct": 0
+        },
+        {
+            "q": "Ce atribut CSS stabilește culoarea textului?",
+            "a": [
+                "background",
+                "font-size",
+                "color",
+                "text-align"
+            ],
+            "correct": 2
+        },
+        {
+            "q": "Ce proprietate CSS stabilește culoarea de fond?",
+            "a": [
+                "color",
+                "background-color",
+                "font-family",
+                "border"
+            ],
+            "correct": 1
+        },
+        {
+            "q": "Ce proprietate CSS stabilește familia fontului?",
+            "a": [
+                "font-size",
+                "font-weight",
+                "font-family",
+                "font-color"
+            ],
+            "correct": 2
+        },
+        {
+            "q": "Ce proprietate CSS modifică dimensiunea textului?",
+            "a": [
+                "font-size",
+                "font-family",
+                "text-align",
+                "text-style"
+            ],
+            "correct": 0
+        },
+        {
+            "q": "Ce proprietate CSS permite alinierea textului la centru?",
+            "a": [
+                "align",
+                "text-align",
+                "center",
+                "position"
+            ],
+            "correct": 1
+        },
+        {
+            "q": "Ce proprietate CSS poate afișa un chenar în jurul unei imagini?",
+            "a": [
+                "border",
+                "outline-text",
+                "frame",
+                "image-border"
+            ],
+            "correct": 0
+        },
+        {
+            "q": "Ce atribut al unei imagini stabilește înălțimea?",
+            "a": [
+                "width",
+                "size",
+                "height",
+                "length"
+            ],
+            "correct": 2
+        },
+        {
+            "q": "Ce atribut HTML oferă o descriere alternativă a imaginii?",
+            "a": [
+                "href",
+                "alt",
+                "title",
+                "name"
+            ],
+            "correct": 1
+        },
+        {
+            "q": "Ce atribut HTML poate indica o imagine folosită ca fundal în HTML-ul clasic?",
+            "a": [
+                "src",
+                "background",
+                "href",
+                "alt"
+            ],
+            "correct": 1
+        },
+        {
+            "q": "Ce etichetă definește un element al unei liste?",
+            "a": [
+                "<ul>",
+                "<ol>",
+                "<li>",
+                "<list>"
+            ],
+            "correct": 2
+        },
+        {
+            "q": "Ce proprietate CSS poate controla modul de afișare a marcatorilor unei liste?",
+            "a": [
+                "list-style-type",
+                "font-size",
+                "text-align",
+                "display-color"
+            ],
+            "correct": 0
+        },
+        {
+            "q": "Cum se creează o legătură către o pagină din același director?",
+            "a": [
+                "<a src='pagina.html'>",
+                "<a href='pagina.html'>",
+                "<link='pagina.html'>",
+                "<img href='pagina.html'>"
+            ],
+            "correct": 1
+        },
+        {
+            "q": "Cum se creează o legătură către un site extern?",
+            "a": [
+                "<a href='https://exemplu.ro'>",
+                "<a src='https://exemplu.ro'>",
+                "<img src='https://exemplu.ro'>",
+                "<link text='https://exemplu.ro'>"
+            ],
+            "correct": 0
+        },
+        {
+            "q": "Cum se deschide un link într-o filă nouă a browserului?",
+            "a": [
+                "target='_self'",
+                "target='_blank'",
+                "href='_new'",
+                "open='new'"
+            ],
+            "correct": 1
+        },
+        {
+            "q": "Ce element HTML permite definirea unei imagini cu mai multe zone active?",
+            "a": [
+                "<area>",
+                "<map>",
+                "<picture>",
+                "<canvas>"
+            ],
+            "correct": 1
+        },
+        {
+            "q": "Ce atribut leagă o imagine de o hartă de imagine?",
+            "a": [
+                "href",
+                "usemap",
+                "ismapname",
+                "target"
+            ],
+            "correct": 1
+        },
+        {
+            "q": "Ce etichetă definește titlul unui tabel?",
+            "a": [
+                "<thead>",
+                "<caption>",
+                "<title>",
+                "<th>"
+            ],
+            "correct": 1
+        },
+        {
+            "q": "Ce etichetă definește o celulă de antet într-un tabel?",
+            "a": [
+                "<td>",
+                "<tr>",
+                "<th>",
+                "<caption>"
+            ],
+            "correct": 2
+        },
+        {
+            "q": "Ce atribut HTML permite unirea mai multor coloane într-o celulă?",
+            "a": [
+                "rowspan",
+                "colspan",
+                "cellspacing",
+                "width"
+            ],
+            "correct": 1
+        },
+        {
+            "q": "Ce atribut HTML permite unirea mai multor rânduri într-o celulă?",
+            "a": [
+                "colspan",
+                "rowspan",
+                "cellpadding",
+                "height"
+            ],
+            "correct": 1
+        },
+        {
+            "q": "Ce atribut al tabelului stabilește distanța dintre conținutul celulei și chenar în HTML-ul clasic?",
+            "a": [
+                "cellpadding",
+                "cellspacing",
+                "border",
+                "colspan"
+            ],
+            "correct": 0
+        },
+        {
+            "q": "Ce atribut HTML stabilește distanța dintre celulele unui tabel?",
+            "a": [
+                "cellpadding",
+                "cellspacing",
+                "rowspan",
+                "align"
+            ],
+            "correct": 1
+        },
+        {
+            "q": "Ce proprietate CSS stabilește culoarea de fundal a unui tabel?",
+            "a": [
+                "font-color",
+                "background-color",
+                "text-align",
+                "border-style"
+            ],
+            "correct": 1
+        },
+        {
+            "q": "Ce proprietate CSS stabilește lățimea unei celule?",
+            "a": [
+                "height",
+                "width",
+                "size",
+                "length"
+            ],
+            "correct": 1
+        },
+        {
+            "q": "Ce etichetă HTML clasică era folosită pentru definirea unui set de cadre?",
+            "a": [
+                "<frameset>",
+                "<frame>",
+                "<iframe>",
+                "<section>"
+            ],
+            "correct": 0
+        },
+        {
+            "q": "Ce etichetă HTML clasică definea un cadru individual?",
+            "a": [
+                "<frameset>",
+                "<frame>",
+                "<frames>",
+                "<iframe>"
+            ],
+            "correct": 1
+        },
+        {
+            "q": "Ce atribut al etichetei frameset permitea împărțirea paginii în cadre verticale?",
+            "a": [
+                "rows",
+                "cols",
+                "align",
+                "width"
+            ],
+            "correct": 1
+        },
+        {
+            "q": "Ce atribut al etichetei frameset permitea împărțirea paginii în cadre orizontale?",
+            "a": [
+                "cols",
+                "rows",
+                "height",
+                "scrolling"
+            ],
+            "correct": 1
+        },
+        {
+            "q": "Ce atribut al unui cadru indica pagina HTML afișată în interiorul acestuia?",
+            "a": [
+                "href",
+                "src",
+                "target",
+                "name"
+            ],
+            "correct": 1
+        },
+        {
+            "q": "Ce atribut al unui cadru controla afișarea barelor de defilare în HTML-ul clasic?",
+            "a": [
+                "scrolling",
+                "overflow",
+                "position",
+                "display"
+            ],
+            "correct": 0
+        },
+        {
+            "q": "Ce etichetă HTML modernă permite încorporarea unei alte pagini web?",
+            "a": [
+                "<frame>",
+                "<frameset>",
+                "<iframe>",
+                "<embedpage>"
+            ],
+            "correct": 2
+        },
+        {
+            "q": "Ce atribut al formularului indică metoda de transmitere a datelor?",
+            "a": [
+                "action",
+                "method",
+                "name",
+                "target"
+            ],
+            "correct": 1
+        },
+        {
+            "q": "Ce metodă de transmitere a datelor nu le adaugă în mod obișnuit în URL?",
+            "a": [
+                "GET",
+                "POST",
+                "LINK",
+                "SEND"
+            ],
+            "correct": 1
+        },
+        {
+            "q": "Ce valoare a atributului type creează un buton de resetare?",
+            "a": [
+                "button",
+                "submit",
+                "reset",
+                "clear"
+            ],
+            "correct": 2
+        },
+        {
+            "q": "Ce atribut asociază un câmp de formular cu numele transmis către server?",
+            "a": [
+                "id",
+                "class",
+                "name",
+                "style"
+            ],
+            "correct": 2
+        },
+        {
+            "q": "Ce tip de câmp permite introducerea unei parole?",
+            "a": [
+                "type='text'",
+                "type='password'",
+                "type='hidden'",
+                "type='email'"
+            ],
+            "correct": 1
+        },
+        {
+            "q": "Ce tip de input permite alegerea unui fișier de pe calculator?",
+            "a": [
+                "type='image'",
+                "type='file'",
+                "type='document'",
+                "type='upload'"
+            ],
+            "correct": 1
+        },
+        {
+            "q": "Ce etichetă HTML creează o listă derulantă de opțiuni?",
+            "a": [
+                "<input>",
+                "<select>",
+                "<optionlist>",
+                "<dropdown>"
+            ],
+            "correct": 1
+        },
+        {
+            "q": "Ce etichetă definește o opțiune dintr-o listă select?",
+            "a": [
+                "<choice>",
+                "<item>",
+                "<option>",
+                "<selectitem>"
+            ],
+            "correct": 2
+        },
+        {
+            "q": "Ce atribut permite selectarea inițială a unei opțiuni dintr-o listă?",
+            "a": [
+                "checked",
+                "selected",
+                "active",
+                "default"
+            ],
+            "correct": 1
+        },
+        {
+            "q": "Ce etichetă HTML creează un câmp de introducere pe mai multe rânduri?",
+            "a": [
+                "<input>",
+                "<textarea>",
+                "<text>",
+                "<multiline>"
+            ],
+            "correct": 1
+        },
+        {
+            "q": "Ce atribut face obligatorie completarea unui câmp de formular?",
+            "a": [
+                "required",
+                "checked",
+                "selected",
+                "disabled"
+            ],
+            "correct": 0
+        },
+        {
+            "q": "Ce atribut dezactivează un câmp de formular?",
+            "a": [
+                "readonly",
+                "required",
+                "disabled",
+                "hidden"
+            ],
+            "correct": 2
+        },
+        {
+            "q": "Ce atribut al unui formular indică pagina care primește datele?",
+            "a": [
+                "method",
+                "action",
+                "name",
+                "value"
+            ],
+            "correct": 1
+        },
+        {
+            "q": "Ce etichetă HTML permite încorporarea unui videoclip?",
+            "a": [
+                "<movie>",
+                "<media>",
+                "<video>",
+                "<film>"
+            ],
+            "correct": 2
+        },
+        {
+            "q": "Ce atribut al etichetei video afișează controalele de redare?",
+            "a": [
+                "controls",
+                "buttons",
+                "play",
+                "interface"
+            ],
+            "correct": 0
+        },
+        {
+            "q": "Ce atribut al elementului video stabilește imaginea afișată înainte de redare?",
+            "a": [
+                "thumbnail",
+                "poster",
+                "preview",
+                "cover"
+            ],
+            "correct": 1
+        },
+        {
+            "q": "Ce etichetă HTML permite redarea unui fișier audio?",
+            "a": [
+                "<music>",
+                "<mp3>",
+                "<audio>",
+                "<sound>"
+            ],
+            "correct": 2
+        },
+        {
+            "q": "Ce atribut pornește automat redarea unui element audio sau video, dacă browserul permite?",
+            "a": [
+                "controls",
+                "autoplay",
+                "loop",
+                "muted"
+            ],
+            "correct": 1
+        },
+        {
+            "q": "Ce atribut repetă automat redarea unui fișier audio sau video?",
+            "a": [
+                "repeat",
+                "again",
+                "loop",
+                "replay"
+            ],
+            "correct": 2
+        },
+        {
+            "q": "Ce atribut pornește un videoclip fără sunet?",
+            "a": [
+                "silent",
+                "muted",
+                "nosound",
+                "volume='0'"
+            ],
+            "correct": 1
+        },
+        {
+            "q": "Ce etichetă poate specifica mai multe surse pentru un element audio sau video?",
+            "a": [
+                "<source>",
+                "<media>",
+                "<file>",
+                "<track>"
+            ],
+            "correct": 0
+        },
+        {
+            "q": "Ce etichetă poate fi folosită pentru încorporarea conținutului extern sau a unor plug-in-uri?",
+            "a": [
+                "<plugin>",
+                "<embed>",
+                "<external>",
+                "<objectfile>"
+            ],
+            "correct": 1
+        },
+        {
+            "q": "Ce element HTML este utilizat pentru încorporarea unui videoclip YouTube?",
+            "a": [
+                "<video-youtube>",
+                "<iframe>",
+                "<youtube>",
+                "<movie>"
+            ],
+            "correct": 1
+        },
+        {
+            "q": "Ce atribut stabilește adresa paginii încorporate într-un iframe?",
+            "a": [
+                "href",
+                "src",
+                "action",
+                "poster"
+            ],
+            "correct": 1
+        },
+        {
+            "q": "Care este extensia obișnuită a unui fișier CSS?",
+            "a": [
+                ".html",
+                ".js",
+                ".css",
+                ".cpp"
+            ],
+            "correct": 2
+        },
+        {
+            "q": "Cum se poate aplica CSS direct unui element HTML?",
+            "a": [
+                "Prin atributul style",
+                "Prin atributul href",
+                "Prin atributul src",
+                "Prin atributul alt"
+            ],
+            "correct": 0
+        }
+    ]
+}

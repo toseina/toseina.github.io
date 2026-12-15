@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="ro">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Erasmus+</title>
+        <link rel="stylesheet" href="style.css">
+    </head>
+
+    <body>
+        <nav class="sidebar" id="sidebar">
+            <div class="sidebar-title">Erasmus+</div>
+
+            <div class="nav-group">
+                <div class="nav-heading">quiz</div>
+                <button class="nav-link" onclick="showSection('home'); closeMenuOnMobile();">
+                    toate categoriile
+                </button>
+            </div>
+
+            <div class="nav-group">
+                <div class="nav-heading">lectii</div>
+                <button class="nav-link" onclick="showLessons('cpp'); closeMenuOnMobile();">
+                    lectii C++
+                </button>
+                <button class="nav-link" onclick="showLessons('html'); closeMenuOnMobile();">
+                    lectii HTML
+                </button>
+            </div>
+        </nav>
+
+        <main class="main-content">
+            <div class="container" id="home">
+                <h2>alege categoria</h2>
+                <div class="categories">
+                    <button onclick="startQuiz('cpp')">C++</button>
+                    <button onclick="startQuiz('html')">HTML</button>
+                </div>
+            </div>
+
+            <div class="container" id="quiz">
+                <h2 id="category"></h2>
+                <p id="progress"></p>
+
+                <h3 id="question"></h3>
+                <div id="answers"></div>
+
+                <button id="next" onclick="nextQuestion()" disabled>
+                    urmatoarea intrebare
+                </button>
+            </div>
+
+            <div class="container" id="result">
+                <h2>test finalizat</h2>
+                <p id="score"></p>
+                <p id="message"></p>
+
+                <button onclick="restartQuiz()">reincepe testul</button>
+                <button onclick="goHome()">pagina principala</button>
+            </div>
+
+            <div class="container" id="lessons">
+                <h2 id="lessons-title">lectii</h2>
+                <div id="lessons-content" class="lessons-list">
+                </div>
+            </div>
+        </main>
+
+        <script src="script.js"></script>
+    </body>
+</html>

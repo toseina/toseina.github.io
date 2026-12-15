@@ -1,0 +1,368 @@
+{
+    "cpp": [
+        {
+            "id": "elemente-de-baza",
+            "module": "elemente de baza si mediul de programare al limbajului C++",
+            "topics": [
+                {
+                    "title": "structura programelor",
+                    "content": "un program c++ este format din mai multe parti.\nde obicei, incepe cu `#include <iostream>`, care permite folosirea comenzilor de citire si afisare.\napoi putem scrie `using namespace std;`, iar functia `int main()` este locul de unde incepe executarea programului.\ninstructiunile se scriu intre acolade `{ }`, iar la final se foloseste `return 0;` pentru a arata ca programul s-a terminat corect.\nexemplu:\n```cpp\n#include <iostream>\nusing namespace std;\nint main() {\n    cout << \"salut!\";\n    return 0;\n}\n```de retinut: `main()` este punctul de pornire al programului."
+                },
+                {
+                    "title": "vocabularul limbajului",
+                    "content": "limbajul c++ are anumite reguli si simboluri care ne ajuta sa scriem programe.\n1. identificatorii sunt numele pe care le dam variabilelor si functiilor. de exemplu: `varsta`, `nota`, `suma`. numele trebuie sa inceapa cu o litera sau cu `_` si nu poate contine spatii.\n2. cuvintele cheie sunt cuvinte speciale, care au deja un rol in limbaj. cateva exemple sunt: `int`, `float`, `if`, `else`, `while` si `return`. nu putem folosi aceste cuvinte ca nume pentru variabile.\n3. separatorii sunt simboluri care organizeaza codul si separa diferite parti ale programului. exemple: `;` marcheaza sfarsitul unei instructiuni, `{ }` delimiteaza un bloc de cod, iar `( )` se folosesc in functii si conditii.\n4. operatorii sunt simboluri folosite pentru calcule sau comparatii. de exemplu:\n- `+` adunare\n- `-` scadere\n- `*` inmultire\n- `/` impartire\n- `==` egalitate\n- `>` mai mare\n- `<` mai mic\n- `=` atribuie o valoare.\nexemplu:\n```cpp\nint varsta = 18;\nint nota = 9;\nint suma = varsta + nota;\n\nif (suma > 20) {\n    cout << \"suma este mai mare decat 20\";\n}\n```de retinut: identificatorii sunt nume, cuvintele cheie au un rol special, separatorii organizeaza codul, iar operatorii efectueaza calcule sau comparatii."
+                },
+                {
+                    "title": "tipuri simple de date (standard)",
+                    "content": "in c++, tipurile de date ne spun ce fel de valori poate memora o variabila.\n1. `int` se foloseste pentru numere intregi, de exemplu: `10`, `25`, `-4`.\n2. `float` se foloseste pentru numere zecimale, de exemplu: `3.14` sau `5.5`.\n3. `double` este tot pentru numere zecimale, dar permite o precizie mai mare decat `float`.\n4. `char` memoreaza un singur caracter, scris intre apostrofuri, de exemplu: `'A'`.\n5. `bool` poate avea doar doua valori: `true` (adevarat) sau `false` (fals).\nmodificatorii schimba intervalul sau modul de reprezentare al unor tipuri de date:\n- `short` foloseste un interval mai mic pentru numere intregi.\n- `long` permite un interval mai mare.\n- `unsigned` permite doar valori pozitive si zero.\n- `signed` permite valori pozitive si negative.\nexemplu de cod:\n```cpp\nint varsta = 18;\nfloat nota = 9.5;\ndouble pret = 12.99;\nchar litera = 'A';\nbool esteCorect = true;\nunsigned int numar = 20;\n```de retinut: `int` = intreg, `float` si `double` = zecimale, `char` = caracter, `bool` = adevarat sau fals."
+                },
+                {
+                    "title": "constante, variabile, expresii",
+                    "content": "in programare folosim variabile si constante pentru a pastra diferite valori.\n1. o variabila este o zona de memorie in care pastram o valoare care se poate modifica. de exemplu: `int varsta = 17;`.\n2. declararea inseamna stabilirea tipului si a numelui variabilei, de exemplu: `int numar;`.\n3. initializarea inseamna atribuirea unei valori inca de la declarare, de exemplu: `int numar = 10;`.\n4. o constanta este o valoare care nu poate fi modificata dupa initializare. pentru aceasta folosim cuvantul `const`.\n5. o expresie este o combinatie de valori, variabile si operatori care produce un rezultat. de exemplu: `5 + 3` are rezultatul `8`.\nexemplu de cod:\n```cpp\nint a = 5;\nint b = 3;\nint suma = a + b;\n\nconst double pi = 3.14;\n\ncout << suma;\n```rezultatul afisat va fi `8`.\nde retinut: variabila isi poate schimba valoarea, constanta ramane neschimbata, iar expresia produce un rezultat."
+                },
+                {
+                    "title": "citirea/scrierea datelor",
+                    "content": "in c++, putem introduce date de la tastatura si putem afisa rezultate pe ecran.\n1. `#include <iostream>` este biblioteca necesara pentru comenzile de citire si afisare.\n2. `cout` este folosit pentru afisarea mesajelor sau valorilor pe ecran.\n3. `cin` este folosit pentru citirea datelor introduse de utilizator.\n4. operatorul `<<` trimite informatii catre ecran, iar `>>` preia informatii de la tastatura.\n5. `endl` sau `\\n` sunt folosite pentru trecerea la randul urmator.\nexemplu de cod:\n```cpp\n#include <iostream>\nusing namespace std;\n\nint main() {\n    int numar;\n    cout << \"introdu un numar: \";\n    cin >> numar;\n    cout << \"numarul introdus este: \" << numar;\n    return 0;\n}\n```pentru formatarea numerelor zecimale putem folosi biblioteca `#include <iomanip>`, impreuna cu `fixed` si `setprecision()`.\nexemplu:\n```cpp\n#include <iostream>\n#include <iomanip>\nusing namespace std;\n\nint main() {\n    double pret = 12.5678;\n    cout << fixed << setprecision(2) << pret;\n    return 0;\n}\n```rezultatul va fi `12.57`.\nde retinut: `cin` citeste, `cout` afiseaza, iar `iostream` permite folosirea acestor comenzi."
+                }
+            ]
+        },
+        {
+            "id": "structuri-de-control",
+            "module": "structuri de control",
+            "topics": [
+                {
+                    "title": "structura liniară",
+                    "content": "structura liniara este cea mai simpla forma de executare a instructiunilor. comenzile sunt executate una dupa alta, exact in ordinea in care sunt scrise, de sus in jos.\nfiecare instructiune se termina, de obicei, cu `;`.\nexemplu de cod:\n```cpp\n#include <iostream>\nusing namespace std;\n\nint main() {\n    int a = 5;\n    int b = 3;\n    int suma = a + b;\n\n    cout << suma;\n    return 0;\n}\n```mai intai se declara variabilele, apoi se calculeaza suma si la final se afiseaza rezultatul `8`.\nde retinut: structura liniara executa comenzile una dupa alta, fara sa sara peste ele."
+                },
+                {
+                    "title": "structura alternativă",
+                    "content": "structura alternativa permite programului sa aleaga ce instructiuni executa, in functie de o conditie.\n1. `if` executa un bloc de cod daca o conditie este adevarata.\n2. `else if` verifica o alta conditie daca prima nu este adevarata. putem folosi mai multe variante `else if`.\n3. `else` se executa atunci cand niciuna dintre conditiile anterioare nu este adevarata.\nexemplu cu if, else if si else:\n```cpp\nint nota = 8;\n\nif (nota >= 9) {\n    cout << \"foarte bine\";\n} else if (nota >= 5) {\n    cout << \"promovat\";\n} else {\n    cout << \"nepromovat\";\n}\n````switch` este folosit atunci cand vrem sa alegem intre mai multe valori posibile ale unei variabile. fiecare varianta este marcata cu `case`, iar `break` opreste executarea celorlalte cazuri.\nexemplu cu switch:\n```cpp\nint zi = 2;\n\nswitch (zi) {\n    case 1:\n        cout << \"luni\";\n        break;\n    case 2:\n        cout << \"marti\";\n        break;\n    default:\n        cout << \"alta zi\";\n}\n````default` se executa daca nu se potriveste niciun caz.\nde retinut: `if` verifica o conditie, `else` reprezinta varianta alternativa, iar `switch` alege dintre mai multe cazuri."
+                },
+                {
+                    "title": "structuri repetitive",
+                    "content": "structurile repetitive sunt folosite atunci cand vrem sa executam aceleasi instructiuni de mai multe ori, fara sa le scriem de fiecare data.\n1. `for` este folosit de obicei atunci cand stim de cate ori vrem sa repetam o instructiune. contine initializarea, conditia si modificarea variabilei.\nexemplu:\n```cpp\nfor (int i = 1; i <= 5; i++) {\n    cout << i << endl;\n}\n```acest program afiseaza numerele de la 1 la 5.\n2. `while` repeta instructiunile atata timp cat conditia este adevarata. conditia este verificata inainte de executarea blocului, asa ca acesta poate sa nu fie executat deloc.\nexemplu:\n```cpp\nint i = 1;\n\nwhile (i <= 5) {\n    cout << i << endl;\n    i++;\n}\n```3. `do-while` executa instructiunile cel putin o data, deoarece conditia este verificata la final.\nexemplu:\n```cpp\nint i = 1;\n\ndo {\n    cout << i << endl;\n    i++;\n} while (i <= 5);\n```de retinut: `for` este util cand stim numarul de repetari, `while` verifica conditia inainte, iar `do-while` verifica conditia dupa executare."
+                }
+            ]
+        },
+        {
+            "id": "aplicatii-structuri-de-control",
+            "module": "aplicatii structuri de control",
+            "topics": [
+                {
+                    "title": "rezolvarea ecuatiei de gradul I si de gradul al II-lea",
+                    "content": "ecuatiile sunt folosite pentru a afla valoarea necunoscutei x.\necuatia de gradul I are forma `ax + b = 0`, unde `a` trebuie sa fie diferit de 0. solutia se calculeaza cu formula `x = -b / a`.\nexemplu: `2x + 4 = 0`, deci `x = -4 / 2 = -2`.\necuatia de gradul al II-lea are forma `ax^2 + bx + c = 0`. pentru a o rezolva, calculam discriminantul:\n`delta = b * b - 4 * a * c`\n- daca `delta < 0`, ecuatia nu are solutii reale.\n- daca `delta == 0`, ecuatia are o singura solutie reala.\n- daca `delta > 0`, ecuatia are doua solutii reale.\nformulele solutiilor sunt `x1 = (-b - sqrt(delta)) / (2 * a)` si `x2 = (-b + sqrt(delta)) / (2 * a)`.\nexemplu de cod pentru gradul I:\n```cpp\n#include <iostream>\nusing namespace std;\n\nint main() {\n    double a, b;\n    cin >> a >> b;\n\n    if (a != 0)\n        cout << -b / a;\n    else\n        cout << \"nu este ecuatie de gradul I\";\n\n    return 0;\n}\n```de retinut: la gradul I folosim formula `-b/a`, iar la gradul al II-lea calculam mai intai discriminantul."
+                },
+                {
+                    "title": "simplificarea fractiilor",
+                    "content": "simplificarea unei fractii inseamna impartirea numaratorului si a numitorului la acelasi numar, pentru a obtine o fractie mai simpla.\nfolosim cmmdc (cel mai mare divizor comun) pentru a afla cu ce numar trebuie sa impartim cele doua valori.\nexemplu: fractia `12/18`.\ncmmdc(12, 18) = 6.\nimpartim numaratorul si numitorul la 6 si obtinem fractia `2/3`.\nexemplu de cod:\n```cpp\n#include <iostream>\nusing namespace std;\n\nint main() {\n    int a, b;\n    cin >> a >> b;\n\n    int x = a, y = b;\n    while (y != 0) {\n        int r = x % y;\n        x = y;\n        y = r;\n    }\n\n    if (b != 0) {\n        cout << a / x << \"/\" << b / x;\n    }\n\n    return 0;\n}\n```de retinut: pentru a simplifica o fractie, impartim numaratorul si numitorul la cmmdc-ul lor."
+                },
+                {
+                    "title": "aplicatii geometrice (distanta dintre doua puncte, aria/perimetrul unui triunghi, volumul corpurilor regulate, etc.)",
+                    "content": "in geometrie folosim formule matematice pentru a calcula distante, arii, perimetre si volume.\n1. distanta dintre doua puncte A(x1, y1) si B(x2, y2) se calculeaza cu formula `d = sqrt((x2-x1)^2 + (y2-y1)^2)`.\n2. perimetrul unui triunghi este suma celor trei laturi: `P = a + b + c`.\n3. aria unui triunghi se calculeaza cu formula `A = (b * h) / 2`, unde b este baza si h este inaltimea.\n4. volumul cubului este `V = l * l * l`, unde l este lungimea muchiei.\n5. volumul paralelipipedului dreptunghic este `V = L * l * h`.\nexemplu de cod pentru aria unui triunghi:\n```cpp\n#include <iostream>\nusing namespace std;\n\nint main() {\n    double baza, inaltime;\n    cin >> baza >> inaltime;\n\n    double aria = baza * inaltime / 2;\n    cout << aria;\n\n    return 0;\n}\n```de retinut: fiecare figura geometrica are formule proprii pentru calculul ariei, perimetrului sau volumului."
+                },
+                {
+                    "title": "probleme care opereaza asupra cifrelor unui numar",
+                    "content": "asupra cifrelor unui numar putem face diferite operatii, folosind impartirea intreaga si restul impartirii.\n- `n % 10` extrage ultima cifra a numarului.\n- `n / 10` elimina ultima cifra.\n1. suma cifrelor se calculeaza adunand fiecare cifra a numarului.\n2. oglinditul unui numar se obtine prin inversarea ordinii cifrelor.\n3. putem verifica daca un numar este palindrom, adica daca este egal cu oglinditul sau.\nexemplu: pentru numarul 1234, suma cifrelor este 10, iar oglinditul este 4321.\nexemplu de cod pentru suma cifrelor:\n```cpp\n#include <iostream>\nusing namespace std;\n\nint main() {\n    int n, suma = 0;\n    cin >> n;\n\n    while (n > 0) {\n        suma += n % 10;\n        n = n / 10;\n    }\n\n    cout << suma;\n    return 0;\n}\n```exemplu de cod pentru oglindit:\n```cpp\nint n, oglindit = 0;\ncin >> n;\n\nwhile (n > 0) {\n    oglindit = oglindit * 10 + n % 10;\n    n = n / 10;\n}\n\ncout << oglindit;\n```de retinut: `% 10` extrage ultima cifra, iar `/ 10` elimina ultima cifra."
+                },
+                {
+                    "title": "divizibilitate",
+                    "content": "un numar este divizibil cu alt numar daca impartirea lor are restul 0. in c++ verificam acest lucru folosind operatorul `%`.\nexemple de criterii de divizibilitate:\n- cu 2: ultima cifra este para.\n- cu 3: suma cifrelor este divizibila cu 3.\n- cu 5: ultima cifra este 0 sau 5.\n- cu 10: ultima cifra este 0.\ndivizorii proprii sunt divizorii diferiti de 1 si de numarul insusi. divizorii improprii sunt 1 si numarul insusi.\npentru a numara divizorii unui numar, verificam toate valorile de la 1 pana la acel numar.\nexemplu de cod:\n```cpp\n#include <iostream>\nusing namespace std;\n\nint main() {\n    int n, nr = 0;\n    cin >> n;\n\n    for (int i = 1; i <= n; i++) {\n        if (n % i == 0) {\n            nr++;\n        }\n    }\n\n    cout << nr;\n    return 0;\n}\n```de retinut: daca `n % i == 0`, inseamna ca numarul i este divizor al lui n."
+                },
+                {
+                    "title": "numere prime, algoritmul lui Euclid",
+                    "content": "un numar prim este un numar natural mai mare decat 1 care are exact doi divizori: 1 si el insusi.\npentru a verifica daca un numar este prim, incercam sa il impartim la numere incepand de la 2. daca gasim un divizor, numarul nu este prim.\nexemplu: 7 este prim, deoarece se imparte exact doar la 1 si 7.\nexemplu de cod:\n```cpp\n#include <iostream>\nusing namespace std;\n\nint main() {\n    int n, prim = 1;\n    cin >> n;\n\n    if (n < 2) prim = 0;\n\n    for (int i = 2; i * i <= n; i++) {\n        if (n % i == 0) {\n            prim = 0;\n            break;\n        }\n    }\n\n    if (prim)\n        cout << \"prim\";\n    else\n        cout << \"nu este prim\";\n\n    return 0;\n}\n```algoritmul lui euclid este folosit pentru calcularea cmmdc-ului a doua numere. se bazeaza pe impartiri repetate si pe restul impartirii.\nexemplu de cod:\n```cpp\nint a, b;\ncin >> a >> b;\n\nwhile (b != 0) {\n    int r = a % b;\n    a = b;\n    b = r;\n}\n\ncout << a;\n```cmmdc-ul poate fi calculat si prin scaderi repetate: scadem numarul mai mic din cel mai mare pana cand cele doua numere devin egale.\nde retinut: un numar prim are exact doi divizori, iar algoritmul lui euclid calculeaza cmmdc-ul."
+                },
+                {
+                    "title": "sirul lui Fibonacci",
+                    "content": "sirul lui fibonacci este un sir de numere in care fiecare termen, incepand cu al treilea, este suma celor doi termeni anteriori.\nprimii termeni sunt: `0, 1, 1, 2, 3, 5, 8, 13, 21...`.\nregula de calcul este `f(n) = f(n-1) + f(n-2)`.\nexemplu de cod:\n```cpp\n#include <iostream>\nusing namespace std;\n\nint main() {\n    int n, a = 0, b = 1, c;\n    cin >> n;\n\n    for (int i = 1; i <= n; i++) {\n        cout << a << \" \";\n        c = a + b;\n        a = b;\n        b = c;\n    }\n\n    return 0;\n}\n```programul afiseaza primii n termeni ai sirului.\nde retinut: fiecare termen se obtine adunand cei doi termeni dinaintea lui."
+                },
+                {
+                    "title": "calculul unor sume cu termenul general dat",
+                    "content": "uneori trebuie sa calculam suma mai multor termeni care respecta o anumita regula. pentru acest lucru folosim structurile repetitive, de obicei `for`.\nde exemplu, putem calcula suma numerelor de la 1 la n folosind formula `S = 1 + 2 + 3 + ... + n`.\nputem calcula si suma patratelor numerelor: `S = 1^2 + 2^2 + 3^2 + ... + n^2`.\nexemplu de cod pentru suma numerelor de la 1 la n:\n```cpp\n#include <iostream>\nusing namespace std;\n\nint main() {\n    int n, suma = 0;\n    cin >> n;\n\n    for (int i = 1; i <= n; i++) {\n        suma += i;\n    }\n\n    cout << suma;\n    return 0;\n}\n```pentru n = 5, rezultatul este 15.\nde retinut: initializam suma cu 0 si adaugam fiecare termen folosind o bucla."
+                },
+                {
+                    "title": "determinare minim/maxim",
+                    "content": "minimul este cea mai mica valoare dintr-un grup de numere, iar maximul este cea mai mare valoare.\npentru a le determina, initializam minimul si maximul cu prima valoare citita. apoi comparam fiecare numar cu acestea si le actualizam daca este nevoie.\nexemplu: pentru numerele `4, 9, 2, 7`, minimul este 2, iar maximul este 9.\nexemplu de cod:\n```cpp\n#include <iostream>\nusing namespace std;\n\nint main() {\n    int n, x, minim, maxim;\n    cin >> n;\n\n    cin >> x;\n    minim = maxim = x;\n\n    for (int i = 2; i <= n; i++) {\n        cin >> x;\n\n        if (x < minim)\n            minim = x;\n\n        if (x > maxim)\n            maxim = x;\n    }\n\n    cout << \"minim: \" << minim << endl;\n    cout << \"maxim: \" << maxim;\n\n    return 0;\n}\n```de retinut: pornim de la prima valoare, apoi actualizam minimul daca gasim un numar mai mic si maximul daca gasim un numar mai mare."
+                }
+            ]
+        },
+        {
+            "id": "tablouri-unidimensionale",
+            "module": "tipul tablou. tablouri unidimensionale",
+            "topics": [
+                {
+                    "title": "declararea, citirea, afisarea tabloului unidimensional",
+                    "content": "un tablou unidimensional este o colectie de mai multe elemente de acelasi tip, pastrate sub acelasi nume. fiecare element are o pozitie numita indice, care incepe de la 0.\ndeclararea unui tablou se face astfel: `int v[100];`, unde 100 reprezinta numarul maxim de elemente.\npentru citirea si afisarea elementelor folosim structura repetitiva `for`.\nexemplu de cod:\n```cpp\n#include <iostream>\nusing namespace std;\n\nint main() {\n    int v[100], n;\n    cin >> n;\n\n    for (int i = 0; i < n; i++) {\n        cin >> v[i];\n    }\n\n    for (int i = 0; i < n; i++) {\n        cout << v[i] << \" \";\n    }\n\n    return 0;\n}\n````v[i]` reprezinta elementul de pe pozitia i.\nde retinut: indicii unui tablou incep de la 0, iar ultimul element se afla pe pozitia `n-1`."
+                },
+                {
+                    "title": "prelucrarea tabloului",
+                    "content": "prelucrarea unui tablou inseamna efectuarea unor operatii asupra elementelor sale. putem calcula suma, media, numarul elementelor care respecta o conditie sau putem selecta anumite valori.\n1. suma elementelor se calculeaza adunand toate valorile.\n2. media aritmetica se obtine impartind suma la numarul elementelor.\n3. numararea inseamna sa aflam cate elemente respecta o anumita conditie.\n4. filtrarea inseamna sa afisam doar elementele care respecta o conditie.\nexemplu de cod:\n```cpp\n#include <iostream>\nusing namespace std;\n\nint main() {\n    int v[100], n, suma = 0, nr = 0;\n    cin >> n;\n\n    for (int i = 0; i < n; i++) {\n        cin >> v[i];\n        suma += v[i];\n\n        if (v[i] % 2 == 0)\n            nr++;\n    }\n\n    cout << \"suma: \" << suma << endl;\n    cout << \"media: \" << (double)suma / n << endl;\n    cout << \"numere pare: \" << nr << endl;\n\n    for (int i = 0; i < n; i++) {\n        if (v[i] > 0)\n            cout << v[i] << \" \";\n    }\n\n    return 0;\n}\n```de retinut: parcurgem tabloul cu `for`, iar in interior putem calcula sume, numara sau verifica elementele."
+                },
+                {
+                    "title": "cautare secventiala, cautare binara",
+                    "content": "cautarea este operatia prin care verificam daca o anumita valoare exista intr-un tablou si pe ce pozitie se afla.\n1. cautarea secventiala verifica elementele unul cate unul, de la primul pana la ultimul. poate fi folosita chiar daca tabloul nu este sortat.\nexemplu de cod:\n```cpp\nint x, poz = -1;\ncin >> x;\n\nfor (int i = 0; i < n; i++) {\n    if (v[i] == x) {\n        poz = i;\n        break;\n    }\n}\n\ncout << poz;\n```daca valoarea nu este gasita, pozitia ramane `-1`.\n2. cautarea binara este mai rapida, dar poate fi folosita doar daca tabloul este sortat. la fiecare pas verificam elementul din mijloc si eliminam jumatate din intervalul de cautare.\nexemplu de cod:\n```cpp\nint st = 0, dr = n - 1;\nint x, poz = -1;\ncin >> x;\n\nwhile (st <= dr) {\n    int mij = (st + dr) / 2;\n\n    if (v[mij] == x) {\n        poz = mij;\n        break;\n    }\n    else if (v[mij] < x) {\n        st = mij + 1;\n    }\n    else {\n        dr = mij - 1;\n    }\n}\n\ncout << poz;\n```de retinut: cautarea secventiala verifica fiecare element, iar cautarea binara injumatateste intervalul. pentru cautarea binara, tabloul trebuie sa fie sortat."
+                },
+                {
+                    "title": "sortare",
+                    "content": "sortarea inseamna aranjarea elementelor unui tablou intr-o anumita ordine, de obicei crescatoare sau descrescatoare.\n1. bubble sort compara elementele vecine si le schimba intre ele daca sunt in ordine gresita. procesul se repeta pana cand tabloul este sortat.\nexemplu de cod bubble sort:\n```cpp\nfor (int i = 0; i < n - 1; i++) {\n    for (int j = 0; j < n - i - 1; j++) {\n        if (v[j] > v[j + 1]) {\n            int aux = v[j];\n            v[j] = v[j + 1];\n            v[j + 1] = aux;\n        }\n    }\n}\n```2. selection sort cauta cel mai mic element din partea nesortata si il pune pe pozitia corecta.\nexemplu de cod selection sort:\n```cpp\nfor (int i = 0; i < n - 1; i++) {\n    int poz = i;\n\n    for (int j = i + 1; j < n; j++) {\n        if (v[j] < v[poz])\n            poz = j;\n    }\n\n    int aux = v[i];\n    v[i] = v[poz];\n    v[poz] = aux;\n}\n```3. functia `sort()` din biblioteca `algorithm` sorteaza elementele automat, in ordine crescatoare.\nexemplu:\n```cpp\n#include <algorithm>\n\nsort(v, v + n);\n```pentru ordinea descrescatoare putem folosi `sort(v, v + n, greater<int>());`.\nde retinut: sortarea crescatoare aranjeaza valorile de la mic la mare, iar cea descrescatoare de la mare la mic."
+                },
+                {
+                    "title": "interclasare",
+                    "content": "interclasarea este operatia prin care combinam doua tablouri deja sortate intr-un singur tablou, care va fi tot sortat.\ncomparam elementele din cele doua tablouri si il copiem in tabloul rezultat pe cel mai mic. continuam pana cand toate elementele au fost copiate.\nexemplu: primul tablou este `1, 4, 7`, iar al doilea este `2, 3, 8`. dupa interclasare obtinem `1, 2, 3, 4, 7, 8`.\nexemplu de cod:\n```cpp\nint a[100], b[100], c[200];\nint n, m;\ncin >> n;\nfor (int i = 0; i < n; i++)\n    cin >> a[i];\n\ncin >> m;\nfor (int i = 0; i < m; i++)\n    cin >> b[i];\n\nint i = 0, j = 0, k = 0;\n\nwhile (i < n && j < m) {\n    if (a[i] < b[j])\n        c[k++] = a[i++];\n    else\n        c[k++] = b[j++];\n}\n\nwhile (i < n)\n    c[k++] = a[i++];\n\nwhile (j < m)\n    c[k++] = b[j++];\n\nfor (int p = 0; p < k; p++)\n    cout << c[p] << \" \";\n```de retinut: interclasarea combina doua tablouri sortate si pastreaza ordinea elementelor."
+                },
+                {
+                    "title": "prelucrari specifice tablourilor unidimensionale",
+                    "content": "asupra tablourilor putem face si operatii precum inserarea, stergerea sau permutarea elementelor.\n1. inserarea unui element inseamna adaugarea unei valori pe o anumita pozitie. pentru a face loc, deplasam elementele spre dreapta.\nexemplu de cod:\n```cpp\nint poz, x;\ncin >> poz >> x;\n\nfor (int i = n; i > poz; i--)\n    v[i] = v[i - 1];\n\nv[poz] = x;\nn++;\n```2. stergerea unui element inseamna eliminarea valorii de pe o pozitie. elementele urmatoare se deplaseaza spre stanga.\nexemplu de cod:\n```cpp\nint poz;\ncin >> poz;\n\nfor (int i = poz; i < n - 1; i++)\n    v[i] = v[i + 1];\n\nn--;\n```3. permutarea circulara spre stanga muta primul element la final, iar celelalte se deplaseaza cu o pozitie spre stanga.\nexemplu de cod:\n```cpp\nint aux = v[0];\n\nfor (int i = 0; i < n - 1; i++)\n    v[i] = v[i + 1];\n\nv[n - 1] = aux;\n```4. permutarea circulara spre dreapta muta ultimul element pe prima pozitie, iar celelalte se deplaseaza spre dreapta.\nexemplu de cod:\n```cpp\nint aux = v[n - 1];\n\nfor (int i = n - 1; i > 0; i--)\n    v[i] = v[i - 1];\n\nv[0] = aux;\n```5. secventele sunt grupuri de elemente aflate pe pozitii consecutive. putem cauta secvente de numere pare, pozitive sau care respecta o anumita conditie.\nde retinut: la inserare deplasam elementele spre dreapta, la stergere spre stanga, iar la permutare mutam elementele circular."
+                }
+            ]
+        }
+    ],
+    "html": [
+        {
+            "id": "notiuni-de-baza-html",
+            "module": "structura unui document html. notiuni de baza",
+            "topics": [
+                {
+                    "title": "structura unui document html",
+                    "content": "un document html este format din mai multe elemente.\n- `<!DOCTYPE html>` declara versiunea html5.\n- `<html>` contine intreaga pagina.\n- `<head>` contine informatii despre pagina.\n- `<title>` stabileste titlul filei din browser.\n- `<body>` contine elementele vizibile.\nexemplu:\n```html\n<!DOCTYPE html>\n<html>\n<head>\n    <title>prima pagina</title>\n</head>\n<body>\n    <h1>salut!</h1>\n    <p>prima mea pagina web.</p>\n</body>\n</html>\n```de retinut: `head` contine informatii, iar `body` contine ceea ce vede utilizatorul."
+                },
+                {
+                    "title": "crearea si editarea paginii html",
+                    "content": "pentru a crea o pagina html avem nevoie de un editor de text si de un browser.\n1. cream un fisier nou.\n2. scriem codul html.\n3. salvam fisierul cu extensia `.html`, de exemplu `index.html`.\n4. deschidem fisierul in browser.\nde retinut: codul se scrie in editor, se salveaza ca `.html` si se deschide in browser."
+                },
+                {
+                    "title": "primul document html",
+                    "content": "un document simplu poate contine un titlu si cateva paragrafe.\nexemplu:\n```html\n<!DOCTYPE html>\n<html>\n<head>\n    <title>pagina mea</title>\n</head>\n<body>\n    <h1>bun venit!</h1>\n    <p>acesta este primul meu document.</p>\n</body>\n</html>\n````h1` reprezinta un titlu, iar `p` un paragraf.\nde retinut: elementele html sunt definite prin taguri."
+                }
+            ]
+        },
+        {
+            "id": "crearea-editarea-paginii-html",
+            "module": "crearea si editarea paginii html",
+            "topics": [
+                {
+                    "title": "blocuri preformatate (br, pre)",
+                    "content": "`<br>` trece textul pe randul urmator, iar `<pre>` pastreaza spatiile si randurile exact cum sunt scrise.\nexemplu:\n```html\n<p>primul rand<br>al doilea rand</p>\n<pre>\n    text cu spatii\n        pastrate\n</pre>\n```de retinut: `br` face rand nou, iar `pre` pastreaza formatarea."
+                },
+                {
+                    "title": "culoarea de fond. culoarea textului",
+                    "content": "putem schimba fundalul si culoarea textului folosind css.\n- `background-color` modifica fundalul.\n- `color` modifica textul.\nexemplu:\n```html\n<body style=\"background-color: lightblue; color: black;\">\n    <h1>salut!</h1>\n</body>\n```de retinut: background-color este pentru fundal, iar color pentru text."
+                },
+                {
+                    "title": "stiluri pentru blocuri de text",
+                    "content": "css permite modificarea aspectului paragrafelor si titlurilor.\nexemplu:\n```html\n<p style=\"color: blue; text-align: center;\">\n    text albastru si centrat\n</p>\n```de retinut: css modifica aspectul elementelor html."
+                },
+                {
+                    "title": "fonturi",
+                    "content": "fontul reprezinta aspectul literelor. putem modifica familia, dimensiunea si culoarea acestuia.\n- `font-family` stabileste tipul fontului.\n- `font-size` stabileste dimensiunea.\n- `color` stabileste culoarea.\nde retinut: aceste proprietati controleaza aspectul textului."
+                },
+                {
+                    "title": "culoarea fontului",
+                    "content": "proprietatea `color` modifica nuanta textului.\nexemplu:\n```html\n<p style=\"color: red;\">text rosu</p>\n<p style=\"color: #0000ff;\">text albastru</p>\n```de retinut: `color` schimba culoarea literelor."
+                },
+                {
+                    "title": "familia font",
+                    "content": "proprietatea `font-family` stabileste forma literelor.\nexemplu:\n```html\n<p style=\"font-family: Arial;\">text cu arial</p>\n<p style=\"font-family: Georgia;\">text cu georgia</p>\n```de retinut: font-family schimba tipul literelor."
+                },
+                {
+                    "title": "dimensiunea fontului",
+                    "content": "proprietatea `font-size` stabileste cat de mare este textul. dimensiunea poate fi exprimata in pixeli (`px`).\nexemplu:\n```html\n<p style=\"font-size: 16px;\">text normal</p>\n<p style=\"font-size: 25px;\">text mare</p>\n```de retinut: font-size controleaza dimensiunea textului."
+                },
+                {
+                    "title": "alinierea blocurilor de text",
+                    "content": "proprietatea `text-align` controleaza alinierea textului.\n- `left` – la stanga.\n- `center` – la centru.\n- `right` – la dreapta.\n- `justify` – pe ambele margini.\nexemplu:\n```html\n<p style=\"text-align: center;\">text centrat</p>\n```de retinut: text-align stabileste alinierea."
+                },
+                {
+                    "title": "linii orizontale",
+                    "content": "tagul `<hr>` adauga o linie orizontala care separa doua sectiuni ale paginii.\nexemplu:\n```html\n<h2>prima sectiune</h2>\n<p>continut</p>\n<hr>\n<h2>a doua sectiune</h2>\n```de retinut: hr este folosit pentru separarea sectiunilor."
+                }
+            ]
+        },
+        {
+            "id": "liste-html",
+            "module": "liste ordonate si neordonate",
+            "topics": [
+                {
+                    "title": "liste ordonate",
+                    "content": "listele ordonate afiseaza elementele numerotate. folosim tagul `<ol>`, iar fiecare element este scris cu `<li>`.\nexemplu:\n```html\n<ol>\n    <li>mere</li>\n    <li>pere</li>\n    <li>banane</li>\n</ol>\n```de retinut: ol creeaza lista numerotata, iar li reprezinta un element."
+                },
+                {
+                    "title": "liste neordonate",
+                    "content": "listele neordonate folosesc marcatori in loc de numere. se foloseste tagul `<ul>`.\nexemplu:\n```html\n<ul>\n    <li>rosu</li>\n    <li>verde</li>\n    <li>albastru</li>\n</ul>\n```de retinut: ul creeaza lista cu marcatori, iar li reprezinta un element."
+                }
+            ]
+        },
+        {
+            "id": "imagini-html",
+            "module": "imagini",
+            "topics": [
+                {
+                    "title": "adresa url a unei imagini",
+                    "content": "pentru a adauga o imagine folosim tagul `<img>` si atributul `src`, care indica locatia imaginii.\nexemplu:\n```html\n<img src=\"imagini/poza.jpg\" alt=\"fotografie\">\n````alt` reprezinta o descriere a imaginii.\nde retinut: src indica locatia, iar alt descrie imaginea."
+                },
+                {
+                    "title": "chenarul si dimensionarea unei imagini",
+                    "content": "putem modifica dimensiunea imaginii cu `width` si `height`, iar chenarul cu `border`.\nexemplu:\n```html\n<img src=\"poza.jpg\" alt=\"peisaj\" style=\"width: 300px; height: 200px; border: 2px solid black;\">\n```de retinut: width este latimea, height este inaltimea, iar border este chenarul."
+                },
+                {
+                    "title": "alinierea imaginii",
+                    "content": "imaginea poate fi aliniata folosind css.\nexemplu:\n```html\n<div style=\"text-align: center;\">\n    <img src=\"poza.jpg\" alt=\"peisaj\" width=\"200\">\n</div>\n```de retinut: text-align: center centreaza imaginea in interiorul elementului parinte."
+                },
+                {
+                    "title": "alinierea textului in jurul imaginii",
+                    "content": "proprietatea `float` permite asezarea textului in jurul unei imagini.\n- `float: left` aseaza imaginea la stanga.\n- `float: right` aseaza imaginea la dreapta.\nexemplu:\n```html\n<img src=\"poza.jpg\" alt=\"peisaj\" style=\"float: left; width: 150px; margin-right: 10px;\">\n<p>textul se aseaza in jurul imaginii.</p>\n```de retinut: float permite textului sa inconjoare imaginea."
+                },
+                {
+                    "title": "imagini pentru fondul paginii",
+                    "content": "putem folosi o imagine ca fundal folosind proprietatea `background-image`.\nexemplu:\n```html\n<body style=\"background-image: url('fundal.jpg'); background-size: cover;\">\n    <h1>pagina mea</h1>\n</body>\n```de retinut: background-image stabileste imaginea de fundal."
+                },
+                {
+                    "title": "imagini folosite ca legaturi",
+                    "content": "o imagine poate deveni o legatura daca o introducem in interiorul tagului `<a>`.\nexemplu:\n```html\n<a href=\"https://www.google.com\">\n    <img src=\"logo.png\" alt=\"google\">\n</a>\n```de retinut: cand apasam imaginea, suntem trimisi catre adresa din href."
+                }
+            ]
+        },
+        {
+            "id": "legaturi-html",
+            "module": "legaturi",
+            "topics": [
+                {
+                    "title": "o legatura catre o pagina aflata in acelasi director",
+                    "content": "pentru a crea o legatura catre o alta pagina din acelasi director folosim tagul `a` si atributul `href`.\nexemplu:\n```html\n<a href=\"despre.html\">despre noi</a>\n```\nla apasarea textului se deschide pagina `despre.html`.\nde retinut: href indica pagina catre care trimite legatura."
+                },
+                {
+                    "title": "o legatura catre un site",
+                    "content": "pentru a trimite utilizatorul catre un site folosim o adresa url completa in atributul `href`.\nexemplu:\n```html\n<a href=\"https://www.google.com\">deschide google</a>\n```\nputem folosi `target=\"_blank\"` pentru a deschide site-ul intr-o fila noua.\nde retinut: href contine adresa destinatiei."
+                },
+                {
+                    "title": "utilizarea unei imagini ca zona activa",
+                    "content": "o imagine poate deveni o legatura daca o introducem in interiorul tagului `a`.\nexemplu:\n```html\n<a href=\"pagina.html\">\n    <img src=\"poza.jpg\" alt=\"deschide pagina\" width=\"200\">\n</a>\n```\nintreaga imagine poate fi apasata pentru a deschide pagina indicata.\nde retinut: tagul a poate transforma o imagine intr-o legatura."
+                }
+            ]
+        },
+        {
+            "id": "tabele-html",
+            "module": "tabele html",
+            "topics": [
+                {
+                    "title": "tabel simplu",
+                    "content": "un tabel organizeaza informatiile in randuri si coloane.\n- `table` creeaza tabelul.\n- `tr` creeaza un rand.\n- `td` creeaza o celula.\nexemplu:\n```html\n<table>\n    <tr>\n        <td>ana</td>\n        <td>18</td>\n    </tr>\n    <tr>\n        <td>ion</td>\n        <td>20</td>\n    </tr>\n</table>\n```\nde retinut: table creeaza tabelul, tr creeaza randurile, iar td creeaza celulele."
+                },
+                {
+                    "title": "tabel cu chenar",
+                    "content": "pentru a adauga chenare unui tabel folosim proprietatea css `border`.\nexemplu:\n```html\n<table style=\"border-collapse: collapse;\">\n    <tr>\n        <td style=\"border: 1px solid black;\">nume</td>\n        <td style=\"border: 1px solid black;\">varsta</td>\n    </tr>\n</table>\n```\n`border-collapse: collapse` uneste chenarele celulelor.\nde retinut: border adauga chenarul tabelului sau al celulelor."
+                },
+                {
+                    "title": "alinierea textului in pagina web",
+                    "content": "proprietatea `text-align` permite alinierea textului din celulele tabelului.\nexemplu:\n```html\n<table>\n    <tr>\n        <td style=\"text-align: center;\">text centrat</td>\n        <td style=\"text-align: right;\">text la dreapta</td>\n    </tr>\n</table>\n```\nvalorile principale sunt left, center, right si justify.\nde retinut: text-align stabileste pozitia textului."
+                },
+                {
+                    "title": "definirea culorii de fond pentru un tabel",
+                    "content": "pentru a schimba fundalul unui tabel folosim proprietatea css `background-color`.\nexemplu:\n```html\n<table style=\"background-color: lightblue;\">\n    <tr>\n        <td>mere</td>\n        <td>pere</td>\n    </tr>\n</table>\n```\nproprietatea poate fi aplicata si unei singure celule.\nde retinut: background-color modifica fundalul."
+                },
+                {
+                    "title": "dimensionarea celulelor unui tabel",
+                    "content": "dimensiunea celulelor poate fi modificata folosind proprietatile `width`, `height` si `padding`.\nexemplu:\n```html\n<td style=\"width: 150px; height: 50px; padding: 10px;\">\n    continut\n</td>\n```\n- `width` stabileste latimea.\n- `height` stabileste inaltimea.\n- `padding` stabileste spatiul din interiorul celulei.\nde retinut: aceste proprietati controleaza dimensiunea celulelor."
+                },
+                {
+                    "title": "titlul unui tabel",
+                    "content": "pentru a adauga un titlu unui tabel folosim tagul `<caption>`, plasat imediat dupa deschiderea tagului table.\nexemplu:\n```html\n<table>\n    <caption>notele elevilor</caption>\n    <tr>\n        <td>ana</td>\n        <td>10</td>\n    </tr>\n</table>\n```\nde retinut: caption reprezinta titlul tabelului."
+                },
+                {
+                    "title": "cap de tabel",
+                    "content": "capul de tabel contine denumirile coloanelor. folosim tagul `<th>`.\nexemplu:\n```html\n<table>\n    <tr>\n        <th>nume</th>\n        <th>nota</th>\n    </tr>\n    <tr>\n        <td>ana</td>\n        <td>10</td>\n    </tr>\n</table>\n```\nde retinut: th este pentru antet, iar td pentru datele obisnuite."
+                }
+            ]
+        },
+        {
+            "id": "cadre-html",
+            "module": "cadre html",
+            "topics": [
+                {
+                    "title": "impartirea in cadre verticale",
+                    "content": "in versiunile vechi de html, tagul `frameset` permitea impartirea ferestrei browserului in mai multe cadre verticale folosind atributul `cols`.\nexemplu:\n```html\n<frameset cols=\"30%,70%\">\n    <frame src=\"meniu.html\">\n    <frame src=\"continut.html\">\n</frameset>\n```\nde retinut: cols stabilea latimea cadrelor. aceasta metoda nu mai este folosita in html5."
+                },
+                {
+                    "title": "impartirea in cadre orizontale",
+                    "content": "pentru impartirea ferestrei in zone orizontale se folosea atributul `rows` al tagului frameset.\nexemplu:\n```html\n<frameset rows=\"30%,70%\">\n    <frame src=\"sus.html\">\n    <frame src=\"jos.html\">\n</frameset>\n```\nde retinut: rows impartea fereastra pe orizontala. frameset este o tehnologie veche."
+                },
+                {
+                    "title": "impartirea in combinatii de cadre orizontale si verticale",
+                    "content": "in html-ul vechi puteam combina mai multe elemente frameset pentru a obtine cadre atat verticale, cat si orizontale.\nexemplu:\n```html\n<frameset rows=\"30%,70%\">\n    <frame src=\"sus.html\">\n    <frameset cols=\"30%,70%\">\n        <frame src=\"meniu.html\">\n        <frame src=\"continut.html\">\n    </frameset>\n</frameset>\n```\nde retinut: cadrele puteau fi combinate, dar aceasta tehnica nu mai este acceptata in html5."
+                },
+                {
+                    "title": "culorile si dimensiunea chenarelor cadrelor",
+                    "content": "in vechile documente html, chenarele cadrelor puteau fi modificate cu atribute precum `border` si `frameborder`.\nin html5 putem obtine chenare folosind css.\nexemplu:\n```html\n<div style=\"border: 2px solid blue; padding: 10px;\">\n    continutul cadrului\n</div>\n```\nde retinut: in paginile moderne folosim css pentru chenare."
+                },
+                {
+                    "title": "adaugarea barelor de defilare in cadre",
+                    "content": "barele de defilare permit vizualizarea continutului care nu incape intr-o anumita zona.\nin css folosim proprietatea `overflow`.\nexemplu:\n```html\n<div style=\"width: 250px; height: 120px; overflow: auto;\">\n    <p>un text mai lung care poate fi derulat.</p>\n</div>\n```\n`overflow: auto` afiseaza bare de defilare atunci cand este nevoie.\nde retinut: overflow controleaza continutul care depaseste dimensiunea elementului."
+                }
+            ]
+        },
+        {
+            "id": "formulare-html",
+            "module": "formulare",
+            "topics": [
+                {
+                    "title": "formular cu un camp de editare si buton de expediere",
+                    "content": "formularele permit utilizatorilor sa introduca si sa trimita informatii. folosim tagul `form` pentru formular si `input` pentru campurile de introducere.\nexemplu:\n```html\n<form action=\"procesare.php\" method=\"post\">\n    <label for=\"nume\">nume:</label>\n    <input type=\"text\" id=\"nume\" name=\"nume\">\n    <button type=\"submit\">trimite</button>\n</form>\n```\n`action` indica destinatia datelor, iar `method` stabileste metoda de trimitere.\nde retinut: form contine formularul, input creeaza campul, iar submit trimite datele."
+                },
+                {
+                    "title": "formular cu buton reset",
+                    "content": "butonul reset permite stergerea valorilor introduse si revenirea campurilor la valorile initiale.\nexemplu:\n```html\n<form>\n    <input type=\"text\" name=\"nume\">\n    <button type=\"reset\">sterge</button>\n</form>\n```\nde retinut: `type=\"reset\"` reseteaza campurile formularului."
+                },
+                {
+                    "title": "formular cu butoane radio",
+                    "content": "butoanele radio permit alegerea unei singure variante dintr-un grup. pentru a functiona ca grup, trebuie sa aiba acelasi atribut `name`.\nexemplu:\n```html\n<form>\n    <input type=\"radio\" name=\"gen\" value=\"masculin\"> masculin\n    <input type=\"radio\" name=\"gen\" value=\"feminin\"> feminin\n</form>\n```\nde retinut: radio permite o singura alegere din acelasi grup."
+                },
+                {
+                    "title": "formular cu casete checkbox",
+                    "content": "casetele checkbox permit selectarea uneia sau mai multor optiuni.\nexemplu:\n```html\n<form>\n    <input type=\"checkbox\" name=\"hobby\" value=\"sport\"> sport\n    <input type=\"checkbox\" name=\"hobby\" value=\"muzica\"> muzica\n    <input type=\"checkbox\" name=\"hobby\" value=\"citit\"> citit\n</form>\n```\nde retinut: checkbox permite selectarea mai multor variante, spre deosebire de radio."
+                },
+                {
+                    "title": "formular cu caseta de fisiere",
+                    "content": "pentru a permite utilizatorului sa aleaga un fisier de pe calculator folosim `input` cu tipul `file`.\nexemplu:\n```html\n<form>\n    <label for=\"fisier\">alege un fisier:</label>\n    <input type=\"file\" id=\"fisier\" name=\"fisier\">\n</form>\n```\nde retinut: `type=\"file\"` permite selectarea unui fisier."
+                },
+                {
+                    "title": "formular cu lista de selectie",
+                    "content": "lista de selectie permite alegerea unei optiuni dintr-o lista. folosim tagul `select`, iar fiecare varianta este definita cu `option`.\nexemplu:\n```html\n<form>\n    <select name=\"oras\">\n        <option value=\"bucuresti\">bucuresti</option>\n        <option value=\"cluj\">cluj</option>\n        <option value=\"iasi\">iasi</option>\n    </select>\n</form>\n```\nde retinut: select creeaza lista, iar option reprezinta o varianta."
+                },
+                {
+                    "title": "formular cu camp de editare",
+                    "content": "campurile de editare permit introducerea unor informatii. tipul campului este stabilit prin atributul `type`.\ncele mai utilizate tipuri sunt:\n- `text` – text simplu.\n- `password` – parola.\n- `email` – adresa de email.\n- `number` – numar.\nexemplu:\n```html\n<form>\n    <input type=\"text\" placeholder=\"numele tau\">\n    <input type=\"email\" placeholder=\"email\">\n    <input type=\"password\" placeholder=\"parola\">\n    <input type=\"number\" placeholder=\"varsta\">\n</form>\n```\nde retinut: atributul type stabileste ce tip de informatie introducem."
+                },
+                {
+                    "title": "formular complex",
+                    "content": "un formular complex combina mai multe tipuri de campuri pentru a colecta informatii diferite.\nexemplu:\n```html\n<form>\n    <label for=\"nume\">nume:</label>\n    <input type=\"text\" id=\"nume\" name=\"nume\"><br><br>\n\n    <label for=\"email\">email:</label>\n    <input type=\"email\" id=\"email\" name=\"email\"><br><br>\n\n    <label for=\"oras\">oras:</label>\n    <select id=\"oras\" name=\"oras\">\n        <option>bucuresti</option>\n        <option>cluj</option>\n    </select><br><br>\n\n    <input type=\"checkbox\" name=\"acord\"> sunt de acord\n    <br><br>\n    <button type=\"submit\">trimite</button>\n    <button type=\"reset\">reseteaza</button>\n</form>\n```\nde retinut: un formular poate contine campuri text, liste, checkbox si butoane."
+                }
+            ]
+        },
+        {
+            "id": "html-multimedia",
+            "module": "html media, video, audio, plug-ins si youtube",
+            "topics": [
+                {
+                    "title": "html media",
+                    "content": "elementele media permit adaugarea continutului multimedia intr-o pagina web, cum ar fi imagini, sunete si videoclipuri.\nhtml5 include taguri speciale pentru redarea continutului direct in browser.\nexemplu:\n```html\n<img src=\"poza.jpg\" alt=\"fotografie\">\n<audio controls src=\"muzica.mp3\"></audio>\n<video controls width=\"400\" src=\"film.mp4\"></video>\n```\nde retinut: elementele media permit afisarea continutului multimedia direct in pagina."
+                },
+                {
+                    "title": "html video",
+                    "content": "tagul `video` permite redarea unui videoclip direct in pagina web. atributul `controls` afiseaza butoanele de redare, pauza si volum.\nexemplu:\n```html\n<video width=\"400\" controls>\n    <source src=\"film.mp4\" type=\"video/mp4\">\n    browserul tau nu suporta redarea video.\n</video>\n```\nalte atribute utile:\n- `autoplay` – porneste automat videoclipul, daca browserul permite.\n- `muted` – dezactiveaza sunetul.\n- `loop` – repeta videoclipul.\n- `poster` – afiseaza o imagine inainte de redare.\nde retinut: video adauga videoclipul, iar controls afiseaza comenzile."
+                },
+                {
+                    "title": "html audio",
+                    "content": "tagul `audio` permite redarea unui fisier audio direct in pagina web. atributul `controls` afiseaza comenzile pentru redare si volum.\nexemplu:\n```html\n<audio controls>\n    <source src=\"muzica.mp3\" type=\"audio/mpeg\">\n    browserul tau nu suporta redarea audio.\n</audio>\n```\natribute utile:\n- `loop` – repeta fisierul audio.\n- `muted` – porneste cu sunetul dezactivat.\n- `autoplay` – incearca redarea automata.\nde retinut: audio adauga sunetul, iar controls permite controlul redarii."
+                },
+                {
+                    "title": "html plug-ins",
+                    "content": "plug-inurile sunt extensii care adaugau functii suplimentare browserului, cum ar fi redarea unor continuturi multimedia.\nin trecut se foloseau tehnologii precum flash sau java applets. acestea sunt acum invechite si nu mai sunt suportate de majoritatea browserelor.\nin html5, continutul multimedia poate fi redat direct folosind elemente precum `audio`, `video` si `iframe`.\nexemplu:\n```html\n<iframe src=\"pagina.html\" width=\"400\" height=\"250\"></iframe>\n```\nde retinut: plug-inurile sunt tehnologii mai vechi, iar html5 ofera elemente integrate pentru continut multimedia."
+                },
+                {
+                    "title": "html youtube",
+                    "content": "un videoclip youtube poate fi introdus intr-o pagina folosind tagul `iframe` si adresa de incorporare a videoclipului.\nexemplu:\n```html\n<iframe width=\"560\" height=\"315\"\n    src=\"https://www.youtube.com/embed/ID_VIDEO\"\n    title=\"videoclip youtube\"\n    allowfullscreen>\n</iframe>\n```\n`ID_VIDEO` trebuie inlocuit cu identificatorul videoclipului dorit. acesta poate fi obtinut din optiunea share - embed de pe youtube.\nde retinut: iframe permite afisarea unui videoclip youtube direct in pagina web."
+                }
+            ]
+        }
+    ]
+}
