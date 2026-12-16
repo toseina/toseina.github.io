@@ -50,12 +50,24 @@ let currentDisplayedAnswers = [];
 let currentCategory = "";
 
 function toggleMenu() {
-    document.getElementById("sidebar").classList.toggle("active");
+    const sidebar = document.getElementById("sidebar");
+    const menuToggle = document.querySelector(".menu-toggle");
+
+    const isOpen = sidebar.classList.toggle("active");
+    if (menuToggle) {
+        menuToggle.classList.toggle("is-hidden", isOpen);
+    }
 }
 
 function closeMenuOnMobile() {
     if (window.innerWidth <= 768) {
-        document.getElementById("sidebar").classList.remove("active");
+        const sidebar = document.getElementById("sidebar");
+        const menuToggle = document.querySelector(".menu-toggle");
+
+        sidebar.classList.remove("active");
+        if (menuToggle) {
+            menuToggle.classList.remove("is-hidden");
+        }
     }
 }
 
