@@ -559,6 +559,626 @@
                 "20"
             ],
             "correct": 1
+        },
+        {
+            "q": "Ce directivă este folosită pentru includerea bibliotecilor în C++?",
+            "a": [
+                "#define",
+                "#include",
+                "#using",
+                "#library"
+            ],
+            "correct": 1
+        },
+        {
+            "q": "Ce extensie poate avea un fișier header în C++?",
+            "a": [
+                ".exe",
+                ".obj",
+                ".h",
+                ".cpp"
+            ],
+            "correct": 2
+        },
+        {
+            "q": "Ce rol are funcția main() într-un program C++?",
+            "a": [
+                "Declară variabile",
+                "Este punctul de pornire al programului",
+                "Oprește compilatorul",
+                "Definește bibliotecile"
+            ],
+            "correct": 1
+        },
+        {
+            "q": "Care dintre următoarele este un identificator valid în C++?",
+            "a": [
+                "2numar",
+                "numar_total",
+                "numar total",
+                "int"
+            ],
+            "correct": 1
+        },
+        {
+            "q": "Care dintre următoarele NU este un cuvânt rezervat în C++?",
+            "a": [
+                "while",
+                "return",
+                "student",
+                "double"
+            ],
+            "correct": 2
+        },
+        {
+            "q": "Ce tip de date este potrivit pentru memorarea numerelor reale cu precizie mai mare?",
+            "a": [
+                "char",
+                "bool",
+                "double",
+                "int"
+            ],
+            "correct": 2
+        },
+        {
+            "q": "Ce valoare are o variabilă de tip bool după atribuirea false?",
+            "a": [
+                "1",
+                "0",
+                "-1",
+                "2"
+            ],
+            "correct": 1
+        },
+        {
+            "q": "Ce operator este folosit pentru împărțirea numerelor?",
+            "a": [
+                "%",
+                "/",
+                "*",
+                "\\"
+            ],
+            "correct": 1
+        },
+        {
+            "q": "Care este rezultatul expresiei 4 + 3 * 2?",
+            "a": [
+                "14",
+                "10",
+                "12",
+                "20"
+            ],
+            "correct": 1
+        },
+        {
+            "q": "Ce valoare are expresia 15 % 4?",
+            "a": [
+                "3",
+                "4",
+                "2",
+                "1"
+            ],
+            "correct": 0
+        },
+        {
+            "q": "Ce operator verifică dacă prima valoare este mai mare sau egală cu a doua?",
+            "a": [
+                "<=",
+                ">=",
+                "==",
+                "!="
+            ],
+            "correct": 1
+        },
+        {
+            "q": "Ce operator logic reprezintă negația?",
+            "a": [
+                "&&",
+                "||",
+                "!",
+                "!="
+            ],
+            "correct": 2
+        },
+        {
+            "q": "Ce afișează cout << 2 + 3 * 4?",
+            "a": [
+                "20",
+                "14",
+                "24",
+                "10"
+            ],
+            "correct": 1
+        },
+        {
+            "q": "Ce face instrucțiunea cin >> x >> y?",
+            "a": [
+                "Afișează două valori",
+                "Citește două valori",
+                "Adună două valori",
+                "Compară două valori"
+            ],
+            "correct": 1
+        },
+        {
+            "q": "Ce instrucțiune se folosește pentru o alternativă cu două ramuri?",
+            "a": [
+                "for",
+                "if...else",
+                "while",
+                "break"
+            ],
+            "correct": 1
+        },
+        {
+            "q": "Ce se întâmplă dacă instrucțiunea if are o condiție falsă și nu există else?",
+            "a": [
+                "Programul se oprește",
+                "Se execută if",
+                "Corpul instrucțiunii if este ignorat",
+                "Se repetă condiția"
+            ],
+            "correct": 2
+        },
+        {
+            "q": "Ce instrucțiune repetă un bloc de cod cât timp condiția este adevărată?",
+            "a": [
+                "switch",
+                "while",
+                "if",
+                "return"
+            ],
+            "correct": 1
+        },
+        {
+            "q": "Ce caracter este folosit pentru delimitarea blocurilor de instrucțiuni?",
+            "a": [
+                "( )",
+                "[ ]",
+                "{ }",
+                "< >"
+            ],
+            "correct": 2
+        },
+        {
+            "q": "De câte ori se execută corpul buclei do-while dacă aceasta este executată?",
+            "a": [
+                "Niciodată",
+                "Cel puțin o dată",
+                "Exact de două ori",
+                "De zece ori"
+            ],
+            "correct": 1
+        },
+        {
+            "q": "Ce instrucțiune încheie execuția funcției curente?",
+            "a": [
+                "continue",
+                "break",
+                "return",
+                "switch"
+            ],
+            "correct": 2
+        },
+        {
+            "q": "Ce valoare are x după executarea instrucțiunilor int x = 5; x += 3;?",
+            "a": [
+                "5",
+                "8",
+                "3",
+                "15"
+            ],
+            "correct": 1
+        },
+        {
+            "q": "Care este rezultatul expresiei 2 * (5 + 3) - 4?",
+            "a": [
+                "12",
+                "16",
+                "10",
+                "20"
+            ],
+            "correct": 0
+        },
+        {
+            "q": "Care este soluția ecuației 3x - 9 = 0?",
+            "a": [
+                "x = 9",
+                "x = 3",
+                "x = -3",
+                "x = 0"
+            ],
+            "correct": 1
+        },
+        {
+            "q": "Ce condiție trebuie verificată pentru ecuația de gradul I ax + b = 0?",
+            "a": [
+                "a != 0",
+                "b != 0",
+                "a = 0",
+                "b = 1"
+            ],
+            "correct": 0
+        },
+        {
+            "q": "Ce se întâmplă cu ecuația ax + b = 0 dacă a = 0 și b != 0?",
+            "a": [
+                "Are o soluție",
+                "Are două soluții",
+                "Nu are soluții",
+                "Are infinit de multe soluții"
+            ],
+            "correct": 2
+        },
+        {
+            "q": "Ce tip de rădăcini are ecuația de gradul al II-lea dacă discriminantul este zero?",
+            "a": [
+                "Două rădăcini reale distincte",
+                "O rădăcină reală dublă",
+                "Nicio rădăcină reală",
+                "Infinit de multe rădăcini"
+            ],
+            "correct": 1
+        },
+        {
+            "q": "Care este rezultatul simplificării fracției 18/24?",
+            "a": [
+                "2/3",
+                "3/4",
+                "4/5",
+                "1/2"
+            ],
+            "correct": 1
+        },
+        {
+            "q": "Care este cel mai mare divizor comun al numerelor 36 și 48?",
+            "a": [
+                "6",
+                "8",
+                "12",
+                "18"
+            ],
+            "correct": 2
+        },
+        {
+            "q": "Care este cel mai mic multiplu comun al numerelor 4 și 6?",
+            "a": [
+                "8",
+                "10",
+                "12",
+                "24"
+            ],
+            "correct": 2
+        },
+        {
+            "q": "Ce condiție verifică dacă un număr este divizibil cu 5?",
+            "a": [
+                "Ultima cifră este 0 sau 5",
+                "Prima cifră este 5",
+                "Numărul este par",
+                "Suma cifrelor este 5"
+            ],
+            "correct": 0
+        },
+        {
+            "q": "Cum verificăm dacă un număr este divizibil cu 3?",
+            "a": [
+                "Este par",
+                "Suma cifrelor este divizibilă cu 3",
+                "Se termină în 3",
+                "Este mai mare decât 3"
+            ],
+            "correct": 1
+        },
+        {
+            "q": "Care este suma cifrelor numărului 472?",
+            "a": [
+                "11",
+                "12",
+                "13",
+                "14"
+            ],
+            "correct": 2
+        },
+        {
+            "q": "Ce valoare are numărul 123 inversat?",
+            "a": [
+                "321",
+                "231",
+                "312",
+                "132"
+            ],
+            "correct": 0
+        },
+        {
+            "q": "Cum se verifică dacă un număr n este par?",
+            "a": [
+                "n % 2 == 1",
+                "n / 2 == 0",
+                "n % 2 == 0",
+                "n * 2 == 0"
+            ],
+            "correct": 2
+        },
+        {
+            "q": "Care este valoarea lui 4!?",
+            "a": [
+                "12",
+                "16",
+                "24",
+                "32"
+            ],
+            "correct": 2
+        },
+        {
+            "q": "Care este suma primelor 5 numere naturale pozitive?",
+            "a": [
+                "10",
+                "15",
+                "20",
+                "25"
+            ],
+            "correct": 1
+        },
+        {
+            "q": "Care este valoarea sumei 1 + 2 + 3 + 4 + 5?",
+            "a": [
+                "10",
+                "12",
+                "15",
+                "20"
+            ],
+            "correct": 2
+        },
+        {
+            "q": "Ce valoare are al treilea termen al șirului Fibonacci dacă acesta începe cu 0 și 1?",
+            "a": [
+                "0",
+                "1",
+                "2",
+                "3"
+            ],
+            "correct": 1
+        },
+        {
+            "q": "Care este cel mai mare divizor comun al numerelor 45 și 30?",
+            "a": [
+                "5",
+                "10",
+                "15",
+                "30"
+            ],
+            "correct": 2
+        },
+        {
+            "q": "Care este volumul unui cub cu latura de 3 cm?",
+            "a": [
+                "9 cm³",
+                "18 cm³",
+                "27 cm³",
+                "36 cm³"
+            ],
+            "correct": 2
+        },
+        {
+            "q": "Care este aria unui cerc cu raza r?",
+            "a": [
+                "2 * PI * r",
+                "PI * r * r",
+                "PI * r",
+                "4 * PI * r"
+            ],
+            "correct": 1
+        },
+        {
+            "q": "Care este perimetrul unui triunghi cu laturile 3, 4 și 5?",
+            "a": [
+                "7",
+                "9",
+                "12",
+                "15"
+            ],
+            "correct": 2
+        },
+        {
+            "q": "Care este volumul unui paralelipiped dreptunghic?",
+            "a": [
+                "L + l + h",
+                "L * l * h",
+                "2 * (L + l)",
+                "L * l"
+            ],
+            "correct": 1
+        },
+        {
+            "q": "Ce reprezintă lungimea diagonalei unui pătrat cu latura a?",
+            "a": [
+                "a * a",
+                "2 * a",
+                "a * sqrt(2)",
+                "a / 2"
+            ],
+            "correct": 2
+        },
+        {
+            "q": "Ce valoare are variabila maxim dacă se inițializează cu primul element al unui tablou și se actualizează când se găsește un element mai mare?",
+            "a": [
+                "Cel mai mic element",
+                "Cel mai mare element",
+                "Numărul de elemente",
+                "Suma elementelor"
+            ],
+            "correct": 1
+        },
+        {
+            "q": "Cum se declară un tablou cu 20 de numere reale de tip double?",
+            "a": [
+                "double a[20]",
+                "int a[20]",
+                "double[20] a",
+                "array double a"
+            ],
+            "correct": 0
+        },
+        {
+            "q": "Ce indice are ultimul element al unui tablou cu n elemente?",
+            "a": [
+                "n",
+                "n + 1",
+                "n - 1",
+                "1"
+            ],
+            "correct": 2
+        },
+        {
+            "q": "Ce se întâmplă dacă accesăm a[10] într-un tablou declarat int a[10]?",
+            "a": [
+                "Accesăm primul element",
+                "Accesăm ultimul element",
+                "Accesăm o poziție în afara tabloului",
+                "Accesăm al zecelea element"
+            ],
+            "correct": 2
+        },
+        {
+            "q": "Cum se calculează media aritmetică a elementelor unui tablou cu n elemente?",
+            "a": [
+                "Suma elementelor împărțită la n",
+                "Produsul elementelor împărțit la n",
+                "Elementul maxim împărțit la n",
+                "Suma elementelor înmulțită cu n"
+            ],
+            "correct": 0
+        },
+        {
+            "q": "Ce algoritm este potrivit pentru găsirea celui mai mic element dintr-un tablou?",
+            "a": [
+                "Căutare binară",
+                "Parcurgerea secvențială a tabloului",
+                "Interclasare",
+                "Bubble Sort obligatoriu"
+            ],
+            "correct": 1
+        },
+        {
+            "q": "Ce complexitate are căutarea secvențială în cazul cel mai defavorabil?",
+            "a": [
+                "O(1)",
+                "O(log n)",
+                "O(n)",
+                "O(n²)"
+            ],
+            "correct": 2
+        },
+        {
+            "q": "Ce complexitate are căutarea binară în cazul obișnuit?",
+            "a": [
+                "O(n)",
+                "O(log n)",
+                "O(n²)",
+                "O(1)"
+            ],
+            "correct": 1
+        },
+        {
+            "q": "Ce element este verificat de obicei la fiecare pas al căutării binare?",
+            "a": [
+                "Primul element",
+                "Ultimul element",
+                "Elementul din mijloc",
+                "Toate elementele simultan"
+            ],
+            "correct": 2
+        },
+        {
+            "q": "Ce face algoritmul Bubble Sort într-o parcurgere?",
+            "a": [
+                "Adună elementele",
+                "Compară și poate interschimba elemente vecine",
+                "Caută doar primul element",
+                "Elimină elementele duplicate"
+            ],
+            "correct": 1
+        },
+        {
+            "q": "Ce înseamnă sortarea crescătoare a unui tablou?",
+            "a": [
+                "Elementele sunt ordonate de la mare la mic",
+                "Elementele sunt ordonate de la mic la mare",
+                "Elementele sunt inversate",
+                "Elementele sunt eliminate"
+            ],
+            "correct": 1
+        },
+        {
+            "q": "Ce operație realizează interschimbarea valorilor a două variabile?",
+            "a": [
+                "swap",
+                "sqrt",
+                "pow",
+                "sort"
+            ],
+            "correct": 0
+        },
+        {
+            "q": "Care este rezultatul interclasării tablourilor sortate [1, 3, 5] și [2, 4, 6] în ordine crescătoare?",
+            "a": [
+                "[1, 2, 3, 4, 5, 6]",
+                "[1, 3, 5, 2, 4, 6]",
+                "[6, 5, 4, 3, 2, 1]",
+                "[2, 4, 6, 1, 3, 5]"
+            ],
+            "correct": 0
+        },
+        {
+            "q": "Ce reprezintă numărul de elemente ale unui tablou?",
+            "a": [
+                "Suma elementelor",
+                "Lungimea tabloului",
+                "Indicele ultimului element",
+                "Valoarea maximă"
+            ],
+            "correct": 1
+        },
+        {
+            "q": "Cum verificăm dacă toate elementele unui tablou sunt pozitive?",
+            "a": [
+                "Verificăm dacă suma este pozitivă",
+                "Verificăm fiecare element dacă este mai mare decât zero",
+                "Verificăm doar primul element",
+                "Sortăm tabloul"
+            ],
+            "correct": 1
+        },
+        {
+            "q": "Ce condiție verifică dacă un element x se găsește într-un tablou a?",
+            "a": [
+                "x == a[i]",
+                "x > a[i]",
+                "x < 0",
+                "a[i] == 0"
+            ],
+            "correct": 0
+        },
+        {
+            "q": "Ce se obține prin parcurgerea unui tablou de la ultimul indice la primul?",
+            "a": [
+                "Sortare crescătoare",
+                "Parcurgere inversă",
+                "Căutare binară",
+                "Interclasare"
+            ],
+            "correct": 1
+        },
+        {
+            "q": "Care este rezultatul eliminării duplicatelor din tabloul [1, 2, 2, 3, 3]?",
+            "a": [
+                "[1, 2, 3]",
+                "[1, 2, 2, 3, 3]",
+                "[2, 3]",
+                "[1, 3]"
+            ],
+            "correct": 0
         }
     ],
     "html": [
